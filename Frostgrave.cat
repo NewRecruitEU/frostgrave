@@ -135,7 +135,9 @@
         <cost name="pts" typeId="points" value="0"/>
       </costs>
       <entryLinks>
-        <entryLink name="Set Current Health" id="9f50-cd21-0bc4-c518" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+        <entryLink name="Set Current Health" id="9f50-cd21-0bc4-c518" collective="false" hidden="false" import="true" sortIndex="1" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+        <entryLink name="Successfuly cast spell by wizard or apprentice" id="6e3d-4747-7422-8a3d" collective="false" hidden="false" import="true" sortIndex="1" targetId="cd58-a102-ab51-93f2" type="selectionEntry"/>
+        <entryLink name="Unsuccessfully cast spell by wizard or apprentice" id="25c6-ec8f-eaf3-7d7e" collective="false" hidden="false" import="true" sortIndex="1" targetId="8f4b-a15a-2584-5c16" type="selectionEntry"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="&lt; Wizard" id="873c-0d2e-fcea-5a82" hidden="false" targetId="73ca-7258-11bf-94eb" type="profile"/>
@@ -35378,7 +35380,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Successfuly cast spell by wizard or apprentice" id="cd58-a102-ab51-93f2" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="Successfully cast spell by wizard or apprentice" id="cd58-a102-ab51-93f2" collective="false" hidden="false" import="true" type="upgrade">
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -35828,6 +35830,11 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </conditions>
         </modifier>
       </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Unsuccessfully cast spell by wizard or apprentice" id="8f4b-a15a-2584-5c16" collective="false" hidden="false" import="true" type="upgrade">
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
