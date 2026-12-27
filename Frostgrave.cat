@@ -389,6 +389,17 @@
                 <entryLink name="Cordial of Clearsight" id="e3c9-c81e-9671-aff2" hidden="false" import="true" targetId="e23b-6f57-5fb9-a190" type="selectionEntry"/>
                 <entryLink name="Cordial of Empowerment" id="6d84-01f1-91b7-6696" hidden="false" import="true" targetId="1f63-e951-64b7-ca32" type="selectionEntry"/>
                 <entryLink name="Elixir of the Chameleon" id="7b70-31f3-ed66-0adc" hidden="false" import="true" targetId="2084-143c-9a06-2a5c" type="selectionEntry"/>
+                <entryLink name="Ethereal Vacuum" id="335b-6471-a5be-b8cb" hidden="false" import="true" targetId="3165-6d4e-3bb1-4182" type="selectionEntry"/>
+                <entryLink name="Philtre of Fairy Dust" id="5708-b8d0-b956-a7e5" hidden="false" import="true" targetId="2bde-2d55-6467-8676" type="selectionEntry"/>
+                <entryLink name="Philtre of Fury" id="aa33-f8b1-a4cb-8775" hidden="false" import="true" targetId="6fb2-3eab-633c-8e5c" type="selectionEntry"/>
+                <entryLink name="Poison" id="4c4b-8a1b-813d-12b6" hidden="false" import="true" targetId="beac-fc8c-a821-3b4a" type="selectionEntry"/>
+                <entryLink name="Potion of Elemental Absorption" id="bcfc-20dc-6cb7-0caf" hidden="false" import="true" targetId="e662-1e1a-8f0c-9f5f" type="selectionEntry"/>
+                <entryLink name="Potion of Fire Breath" id="0f4f-ba33-4636-771e" hidden="false" import="true" targetId="91ae-573b-0924-b70e" type="selectionEntry"/>
+                <entryLink name="Potion of Iron Mind" id="4f3e-3df4-361b-4e32" hidden="false" import="true" targetId="d017-b5d6-ad0c-65f9" type="selectionEntry"/>
+                <entryLink name="Potion of Preservation" id="0730-104e-95d3-0c07" hidden="false" import="true" targetId="02b2-3b16-9afa-facf" type="selectionEntry"/>
+                <entryLink name="Potion of Restoration" id="313e-8e70-db8b-6d80" hidden="false" import="true" targetId="494b-935b-9939-8ab8" type="selectionEntry"/>
+                <entryLink name="Shatterstar Draught" id="6a91-89b1-8a20-c165" hidden="false" import="true" targetId="305d-3760-cfc2-8f94" type="selectionEntry"/>
+                <entryLink name="Shrinking Potion" id="2cd5-129f-9875-e64f" hidden="false" import="true" targetId="5e27-227a-92e6-c800" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="bac5-1ae4-5dac-7932" collective="false" hidden="false" import="true">
@@ -695,6 +706,17 @@
                 <entryLink name="Cordial of Clearsight" id="2db9-863e-8c62-2573" hidden="false" import="true" targetId="e23b-6f57-5fb9-a190" type="selectionEntry"/>
                 <entryLink name="Cordial of Empowerment" id="772e-6e7f-ab9d-9ba9" hidden="false" import="true" targetId="1f63-e951-64b7-ca32" type="selectionEntry"/>
                 <entryLink name="Elixir of the Chameleon" id="30d0-41db-60b5-e002" hidden="false" import="true" targetId="2084-143c-9a06-2a5c" type="selectionEntry"/>
+                <entryLink name="Ethereal Vacuum" id="4453-859a-1d96-1afe" hidden="false" import="true" targetId="3165-6d4e-3bb1-4182" type="selectionEntry"/>
+                <entryLink name="Philtre of Fairy Dust" id="f519-a0bc-9f47-99ef" hidden="false" import="true" targetId="2bde-2d55-6467-8676" type="selectionEntry"/>
+                <entryLink name="Philtre of Fury" id="07ac-a994-c455-4c50" hidden="false" import="true" targetId="6fb2-3eab-633c-8e5c" type="selectionEntry"/>
+                <entryLink name="Poison" id="0f5d-677c-2f45-d7b2" hidden="false" import="true" targetId="beac-fc8c-a821-3b4a" type="selectionEntry"/>
+                <entryLink name="Potion of Elemental Absorption" id="8c6f-a5b7-f202-2d24" hidden="false" import="true" targetId="e662-1e1a-8f0c-9f5f" type="selectionEntry"/>
+                <entryLink name="Potion of Fire Breath" id="a554-1986-ef03-d5ab" hidden="false" import="true" targetId="91ae-573b-0924-b70e" type="selectionEntry"/>
+                <entryLink name="Potion of Iron Mind" id="1cb3-86ea-fbc0-4e8c" hidden="false" import="true" targetId="d017-b5d6-ad0c-65f9" type="selectionEntry"/>
+                <entryLink name="Potion of Preservation" id="7e65-9fba-a2ec-090c" hidden="false" import="true" targetId="02b2-3b16-9afa-facf" type="selectionEntry"/>
+                <entryLink name="Potion of Restoration" id="4303-266c-6a3f-bee4" hidden="false" import="true" targetId="494b-935b-9939-8ab8" type="selectionEntry"/>
+                <entryLink name="Shatterstar Draught" id="086c-3d6b-41a9-aaa6" hidden="false" import="true" targetId="305d-3760-cfc2-8f94" type="selectionEntry"/>
+                <entryLink name="Shrinking Potion" id="0ee0-fc09-e684-bb86" hidden="false" import="true" targetId="5e27-227a-92e6-c800" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="0f20-b712-7e02-3ef8" collective="false" hidden="false" import="true">
@@ -21092,7 +21114,7 @@ example, if they have no open item slot).</description>
       <profiles>
         <profile name="Explosive Cocktail" id="d4e2-b928-9d95-916d" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">As a Grenade spell, no casting roll needed</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Follow the rules of casting the Grenade except it can be used by a non-spell caster. No casting roll needed and the target must be within 8&quot;. Use of this potion cannot replace a move action.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -22392,7 +22414,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <profiles>
         <profile name="Potion of Healing" id="de8f-8e85-84b5-8f1c" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Restores up to 5 lost Health</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Restores up to 5 lost Health. May not take them over their starting health.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -22420,7 +22442,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <profiles>
         <profile name="Potion of Invisibilty" id="05c2-befb-313b-908c" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">As an Invisibility spell, no casting roll needed</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">As an Invisibility spell but no casting roll needed</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -22448,7 +22470,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <profiles>
         <profile name="Potion of Invulnerability" id="92d1-0c80-b52d-cd3a" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Drinker cannot be damaged until after its next activation</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Drinker is immune to damage from non-magic weapons. Whenever this figure activates, roll a die. On a 17+, the effects of the potion end immediately.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -22476,7 +22498,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <profiles>
         <profile name="Potion of Strength" id="520e-10d9-3df4-752b" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">+2 Fight for the rest of the game</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">+1 Fight for the rest of the game.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -22504,7 +22526,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <profiles>
         <profile name="Potion of Teleportation" id="11e2-68bf-f8ba-7c81" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">As a Teleport spell, no casting roll needed</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Use as a Teleport spell but no casting roll needed.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -22532,7 +22554,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <profiles>
         <profile name="Potion of Toughness" id="51bb-a9a8-e52d-2106" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
           <characteristics>
-            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">+1 Armour for the rest of the game</characteristic>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">+1 Armour for the rest of the game.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -36550,6 +36572,1425 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </profile>
       </profiles>
     </selectionEntry>
+    <selectionEntry name="&gt; Buy Ethereal Vacuum" id="cd60-6c63-c899-e224" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="c189-4e0e-093e-3eee" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Ethereal Vacuum" id="4809-5aca-ca9a-3250" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ae3f-e2d8-8a9a-a878" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Ethereal Vacuum" id="7a09-e5d3-ae17-6b17" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b5c9-4ebd-5e7f-5713" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Ethereal Vacuum" id="619e-f4ae-ca06-033d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="a665-3bf6-4c92-e37c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Ethereal Vacuum" id="9b41-1748-bb31-c29f" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="c741-4c2a-654f-51f6" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Ethereal Vacuum" id="2525-0f07-f299-45f4" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="7da0-ca6e-cfae-ec73" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="5946-f594-d248-fef5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="5946-f594-d248-fef5" type="increment" value="1">
+          <repeats>
+            <repeat childId="7a09-e5d3-ae17-6b17" childName="&gt; Obtained Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="5946-f594-d248-fef5" type="decrement" value="1">
+          <repeats>
+            <repeat childId="619e-f4ae-ca06-033d" childName="&gt; Sell Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="5946-f594-d248-fef5" type="increment" value="1">
+          <repeats>
+            <repeat childId="cd60-6c63-c899-e224" childName="&gt; Buy Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="5946-f594-d248-fef5" type="decrement" value="1">
+          <repeats>
+            <repeat childId="4809-5aca-ca9a-3250" childName="&gt; Lost Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="7da0-ca6e-cfae-ec73" type="decrement" value="1">
+          <repeats>
+            <repeat childId="619e-f4ae-ca06-033d" childName="&gt; Sell Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="7da0-ca6e-cfae-ec73" type="increment" value="1">
+          <repeats>
+            <repeat childId="7a09-e5d3-ae17-6b17" childName="&gt; Obtained Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="7da0-ca6e-cfae-ec73" type="increment" value="1">
+          <repeats>
+            <repeat childId="cd60-6c63-c899-e224" childName="&gt; Buy Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="7da0-ca6e-cfae-ec73" type="decrement" value="1">
+          <repeats>
+            <repeat childId="4809-5aca-ca9a-3250" childName="&gt; Lost Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="7da0-ca6e-cfae-ec73" type="decrement" value="1">
+          <repeats>
+            <repeat childId="9b41-1748-bb31-c29f" childName="&gt; Used Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="5946-f594-d248-fef5" type="decrement" value="1">
+          <repeats>
+            <repeat childId="9b41-1748-bb31-c29f" childName="&gt; Used Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Ethereal Vacuum" id="3165-6d4e-3bb1-4182" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="7c34-9401-6406-80fb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="afe5-bd2a-7f80-e7d7" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="2525-0f07-f299-45f4" childName="QTY Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="afe5-bd2a-7f80-e7d7" type="increment" value="1">
+          <repeats>
+            <repeat childId="2525-0f07-f299-45f4" childName="QTY Ethereal Vacuum" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Ethereal Vacuum" id="ad4a-31e3-4a70-ecd3" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">When a character uses an action to opens this bottle, all creatures with the Ethereal trait within 8&quot; must make a Will roll (TN20). If they fail, they are sucked into the bottle and imprisoned. Immediately remove the figure from the table and award any experience points that would have been earned for killing such a creature.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Philtre of Fairy Dust" id="6b49-19ac-e367-e593" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="a48a-88e9-661a-0e4a" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Philtre of Fairy Dust" id="0443-1a4d-2738-f05d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="33f8-2a76-405a-a97a" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Philtre of Fairy Dust" id="93e6-d051-84b8-1d2c" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b052-a0ee-9fa2-d0ed" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Philtre of Fairy Dust" id="ddb1-cf97-5529-d401" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b879-09d5-1776-450d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Philtre of Fairy Dust" id="771f-dc62-ff23-1b51" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4f71-2256-acd5-fe9a" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Philtre of Fairy Dust" id="e536-1b67-82bd-1d9b" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="111c-f681-0d70-3d8f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="6b1b-1ed4-77ff-3f08" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="6b1b-1ed4-77ff-3f08" type="increment" value="1">
+          <repeats>
+            <repeat childId="93e6-d051-84b8-1d2c" childName="&gt; Obtained Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="6b1b-1ed4-77ff-3f08" type="decrement" value="1">
+          <repeats>
+            <repeat childId="ddb1-cf97-5529-d401" childName="&gt; Sell Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="6b1b-1ed4-77ff-3f08" type="increment" value="1">
+          <repeats>
+            <repeat childId="6b49-19ac-e367-e593" childName="&gt; Buy Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="6b1b-1ed4-77ff-3f08" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0443-1a4d-2738-f05d" childName="&gt; Lost Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="111c-f681-0d70-3d8f" type="decrement" value="1">
+          <repeats>
+            <repeat childId="ddb1-cf97-5529-d401" childName="&gt; Sell Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="111c-f681-0d70-3d8f" type="increment" value="1">
+          <repeats>
+            <repeat childId="93e6-d051-84b8-1d2c" childName="&gt; Obtained Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="111c-f681-0d70-3d8f" type="increment" value="1">
+          <repeats>
+            <repeat childId="6b49-19ac-e367-e593" childName="&gt; Buy Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="111c-f681-0d70-3d8f" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0443-1a4d-2738-f05d" childName="&gt; Lost Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="111c-f681-0d70-3d8f" type="decrement" value="1">
+          <repeats>
+            <repeat childId="771f-dc62-ff23-1b51" childName="&gt; Used Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="6b1b-1ed4-77ff-3f08" type="decrement" value="1">
+          <repeats>
+            <repeat childId="771f-dc62-ff23-1b51" childName="&gt; Used Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Philtre of Fairy Dust" id="2bde-2d55-6467-8676" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="369f-3cd5-a052-0ea7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="7ada-b4ef-d807-8587" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="e536-1b67-82bd-1d9b" childName="QTY Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="7ada-b4ef-d807-8587" type="increment" value="1">
+          <repeats>
+            <repeat childId="e536-1b67-82bd-1d9b" childName="QTY Philtre of Fairy Dust" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Philtre of Fairy Dust" id="ea31-3dd9-cdf9-ac7e" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">If used on a weapon, that weapon counts as a magical weapon for the rest of the game. It may be used on an arrow or crossbow bolt, but these will be one-use items.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Philtre of Fury" id="b7e3-95c6-3a5d-ce23" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="23c6-e871-f4be-1672" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Philtre of Fury" id="d552-3e45-b0d6-d0b3" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="bbb5-1523-4f36-3478" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Philtre of Fury" id="8cdb-e832-3376-e364" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="6f5a-6f46-7c42-d133" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Philtre of Fury" id="5fbb-c6df-d9b2-0492" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="fe75-1c16-7bf4-03a3" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Philtre of Fury" id="17ae-7664-1289-7db4" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="bf62-49cc-891b-90ab" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Philtre of Fury" id="41e6-d3a5-7284-5985" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1275-de2d-3825-6f85" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="b277-5bfb-1b07-9210" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="b277-5bfb-1b07-9210" type="increment" value="1">
+          <repeats>
+            <repeat childId="8cdb-e832-3376-e364" childName="&gt; Obtained Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b277-5bfb-1b07-9210" type="decrement" value="1">
+          <repeats>
+            <repeat childId="5fbb-c6df-d9b2-0492" childName="&gt; Sell Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b277-5bfb-1b07-9210" type="increment" value="1">
+          <repeats>
+            <repeat childId="b7e3-95c6-3a5d-ce23" childName="&gt; Buy Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b277-5bfb-1b07-9210" type="decrement" value="1">
+          <repeats>
+            <repeat childId="d552-3e45-b0d6-d0b3" childName="&gt; Lost Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1275-de2d-3825-6f85" type="decrement" value="1">
+          <repeats>
+            <repeat childId="5fbb-c6df-d9b2-0492" childName="&gt; Sell Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1275-de2d-3825-6f85" type="increment" value="1">
+          <repeats>
+            <repeat childId="8cdb-e832-3376-e364" childName="&gt; Obtained Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1275-de2d-3825-6f85" type="increment" value="1">
+          <repeats>
+            <repeat childId="b7e3-95c6-3a5d-ce23" childName="&gt; Buy Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1275-de2d-3825-6f85" type="decrement" value="1">
+          <repeats>
+            <repeat childId="d552-3e45-b0d6-d0b3" childName="&gt; Lost Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1275-de2d-3825-6f85" type="decrement" value="1">
+          <repeats>
+            <repeat childId="17ae-7664-1289-7db4" childName="&gt; Used Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b277-5bfb-1b07-9210" type="decrement" value="1">
+          <repeats>
+            <repeat childId="17ae-7664-1289-7db4" childName="&gt; Used Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Philtre of Fury" id="6fb2-3eab-633c-8e5c" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="dc6a-e302-4d03-ef9a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="be50-c05b-b7cc-77b3" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="41e6-d3a5-7284-5985" childName="QTY Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="be50-c05b-b7cc-77b3" type="increment" value="1">
+          <repeats>
+            <repeat childId="41e6-d3a5-7284-5985" childName="QTY Philtre of Fury" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Philtre of Fury" id="3d2e-b82f-084c-d97f" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">The figure gains a +1 Fight and receives an additional +1 damage modifier on any successful hand-to-hand attack. However, the figure must, if possible, use every action possible during it&apos;s turn to move into combat and fight the closest enemy figure (including uncontrolled creatures) in line of sight and not currently in combat.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Poison" id="691f-1dd0-b221-66c3" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="dad2-a122-e3e3-cd1d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Poison" id="bec8-ba44-5328-41d0" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b2cf-bc9d-7504-d840" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Poison" id="3386-1608-f277-99b9" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="7cbd-fd99-4f96-580c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Poison" id="fad7-285c-a11d-1fca" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="169c-c635-eaf2-1f09" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Poison" id="0ceb-9553-5a58-5cb9" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="da6b-bd9e-466a-bf4e" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Poison" id="6c08-a001-45da-fba2" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="449b-5117-d6cd-3c8a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="df0a-4943-35fa-f8f7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="df0a-4943-35fa-f8f7" type="increment" value="1">
+          <repeats>
+            <repeat childId="3386-1608-f277-99b9" childName="&gt; Obtained Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="df0a-4943-35fa-f8f7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="fad7-285c-a11d-1fca" childName="&gt; Sell Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="df0a-4943-35fa-f8f7" type="increment" value="1">
+          <repeats>
+            <repeat childId="691f-1dd0-b221-66c3" childName="&gt; Buy Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="df0a-4943-35fa-f8f7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bec8-ba44-5328-41d0" childName="&gt; Lost Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="449b-5117-d6cd-3c8a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="fad7-285c-a11d-1fca" childName="&gt; Sell Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="449b-5117-d6cd-3c8a" type="increment" value="1">
+          <repeats>
+            <repeat childId="3386-1608-f277-99b9" childName="&gt; Obtained Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="449b-5117-d6cd-3c8a" type="increment" value="1">
+          <repeats>
+            <repeat childId="691f-1dd0-b221-66c3" childName="&gt; Buy Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="449b-5117-d6cd-3c8a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bec8-ba44-5328-41d0" childName="&gt; Lost Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="449b-5117-d6cd-3c8a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0ceb-9553-5a58-5cb9" childName="&gt; Used Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="df0a-4943-35fa-f8f7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0ceb-9553-5a58-5cb9" childName="&gt; Used Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Poison" id="beac-fc8c-a821-3b4a" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="e447-c30e-29d7-212f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="e8ad-5751-da6f-9899" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="6c08-a001-45da-fba2" childName="QTY Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="e8ad-5751-da6f-9899" type="increment" value="1">
+          <repeats>
+            <repeat childId="6c08-a001-45da-fba2" childName="QTY Poison" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Poison" id="e80d-44a3-72ab-2979" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">May be used to coat any weapon except a staff, bow, or crossbow. It can be used on one arrow or crossbow bolt. The next time this weapon causes damage, the figure that takes the damage is poisoned (assuming that figure is not immune). The weapon loses the ability to poison after the first attack with it that causes damage. This potion is not magic and not affected by anything that cancels magic.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Potion of Elemental Absorption" id="e468-a1f8-016d-8126" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4f5d-7fa8-22e1-faad" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Potion of Elemental Absorption" id="8511-a5c8-6b00-d194" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="38a4-b087-4a9b-85bb" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Potion of Elemental Absorption" id="bada-ee88-93a4-d44b" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1d57-0557-4fdf-b3e0" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Potion of Elemental Absorption" id="0b13-17c7-2e28-d493" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="fe4d-c15b-2705-8113" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Potion of Elemental Absorption" id="f766-2d0c-42d5-3398" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ad39-10ab-86b5-f4ee" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Potion of Elemental Absorption" id="ea3f-3898-d3c1-f2b5" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="951a-e0f8-59d3-d024" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="3de2-83ae-94d8-91a2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="3de2-83ae-94d8-91a2" type="increment" value="1">
+          <repeats>
+            <repeat childId="bada-ee88-93a4-d44b" childName="&gt; Obtained Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="3de2-83ae-94d8-91a2" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0b13-17c7-2e28-d493" childName="&gt; Sell Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="3de2-83ae-94d8-91a2" type="increment" value="1">
+          <repeats>
+            <repeat childId="e468-a1f8-016d-8126" childName="&gt; Buy Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="3de2-83ae-94d8-91a2" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8511-a5c8-6b00-d194" childName="&gt; Lost Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="951a-e0f8-59d3-d024" type="decrement" value="1">
+          <repeats>
+            <repeat childId="0b13-17c7-2e28-d493" childName="&gt; Sell Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="951a-e0f8-59d3-d024" type="increment" value="1">
+          <repeats>
+            <repeat childId="bada-ee88-93a4-d44b" childName="&gt; Obtained Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="951a-e0f8-59d3-d024" type="increment" value="1">
+          <repeats>
+            <repeat childId="e468-a1f8-016d-8126" childName="&gt; Buy Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="951a-e0f8-59d3-d024" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8511-a5c8-6b00-d194" childName="&gt; Lost Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="951a-e0f8-59d3-d024" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f766-2d0c-42d5-3398" childName="&gt; Used Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="3de2-83ae-94d8-91a2" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f766-2d0c-42d5-3398" childName="&gt; Used Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Potion of Elemental Absorption" id="e662-1e1a-8f0c-9f5f" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="11a3-5fe8-f0b3-427c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="5f31-ab84-1b88-1782" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="ea3f-3898-d3c1-f2b5" childName="QTY Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="5f31-ab84-1b88-1782" type="increment" value="1">
+          <repeats>
+            <repeat childId="ea3f-3898-d3c1-f2b5" childName="QTY Potion of Elemental Absorption" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Potion of Elemental Absorption" id="9c7f-023c-1522-9c1b" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">A figure who drinks this potion ignores the next 5 points of elemental damage it takes.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Potion of Fire Breath" id="4999-9c3b-3ae3-895b" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="24ea-7458-6430-f429" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Potion of Fire Breath" id="36e1-aaaf-6edf-a136" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="46b5-0513-f4ba-0e07" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Potion of Fire Breath" id="9e10-ff6e-dbe0-c81a" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="43d9-3a0b-4fce-17db" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Potion of Fire Breath" id="ec17-7721-6a06-78c2" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="51a7-5cc6-72ac-18fd" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Potion of Fire Breath" id="7fc2-1abe-8094-d526" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1fd0-e4d2-9658-c579" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Potion of Fire Breath" id="9359-4611-d130-ab95" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="745c-cbca-466b-c19f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="cf15-8b82-b8c6-8304" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="cf15-8b82-b8c6-8304" type="increment" value="1">
+          <repeats>
+            <repeat childId="9e10-ff6e-dbe0-c81a" childName="&gt; Obtained Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="cf15-8b82-b8c6-8304" type="decrement" value="1">
+          <repeats>
+            <repeat childId="ec17-7721-6a06-78c2" childName="&gt; Sell Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="cf15-8b82-b8c6-8304" type="increment" value="1">
+          <repeats>
+            <repeat childId="4999-9c3b-3ae3-895b" childName="&gt; Buy Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="cf15-8b82-b8c6-8304" type="decrement" value="1">
+          <repeats>
+            <repeat childId="36e1-aaaf-6edf-a136" childName="&gt; Lost Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="745c-cbca-466b-c19f" type="decrement" value="1">
+          <repeats>
+            <repeat childId="36e1-aaaf-6edf-a136" childName="&gt; Lost Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="745c-cbca-466b-c19f" type="increment" value="1">
+          <repeats>
+            <repeat childId="9e10-ff6e-dbe0-c81a" childName="&gt; Obtained Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="745c-cbca-466b-c19f" type="increment" value="1">
+          <repeats>
+            <repeat childId="4999-9c3b-3ae3-895b" childName="&gt; Buy Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="745c-cbca-466b-c19f" type="decrement" value="1">
+          <repeats>
+            <repeat childId="36e1-aaaf-6edf-a136" childName="&gt; Lost Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="745c-cbca-466b-c19f" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7fc2-1abe-8094-d526" childName="&gt; Used Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="cf15-8b82-b8c6-8304" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7fc2-1abe-8094-d526" childName="&gt; Used Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Potion of Fire Breath" id="91ae-573b-0924-b70e" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="9612-d29f-53a7-dd52" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="c154-d33d-c013-add8" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="9359-4611-d130-ab95" childName="QTY Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="c154-d33d-c013-add8" type="increment" value="1">
+          <repeats>
+            <repeat childId="9359-4611-d130-ab95" childName="QTY Potion of Fire Breath" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Potion of Fire Breath" id="9434-1931-bf36-e34f" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">A figure that drinks this potion and still has an action remaining in the same activation, may use that action to make a +3 elemental magic shooting attack at a figure within 6&quot;.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Potion of Iron Mind" id="2831-33b9-998f-0bcd" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b818-6d38-23fb-3122" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-100"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Potion of Iron Mind" id="955d-d57f-84d0-e6d0" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="fc81-e7b2-f876-941f" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Potion of Iron Mind" id="d651-aa05-6df1-b3cb" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="473d-4ec5-a35d-9952" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Potion of Iron Mind" id="7c2f-b6b4-4b2e-6bbd" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="d780-d4a6-5f96-2ac6" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Potion of Iron Mind" id="6493-c6ff-2148-34b0" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="3e33-9d62-6069-06d6" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Potion of Iron Mind" id="d017-b5d6-ad0c-65f9" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="2bad-c0a0-1fdd-923b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="863b-555a-c5d4-8f0e" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="0bb8-a4cc-f180-b327" childName="QTY Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="863b-555a-c5d4-8f0e" type="increment" value="1">
+          <repeats>
+            <repeat childId="0bb8-a4cc-f180-b327" childName="QTY Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Potion of Iron Mind" id="a56f-19f8-d4e1-3f06" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Drinker gains +5 Will for the rest of the game.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="QTY Potion of Iron Mind" id="0bb8-a4cc-f180-b327" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="663b-d2de-e1ae-5536" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="967b-bfa2-6dd8-adc5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="967b-bfa2-6dd8-adc5" type="increment" value="1">
+          <repeats>
+            <repeat childId="d651-aa05-6df1-b3cb" childName="&gt; Obtained Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="967b-bfa2-6dd8-adc5" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7c2f-b6b4-4b2e-6bbd" childName="&gt; Sell Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="967b-bfa2-6dd8-adc5" type="increment" value="1">
+          <repeats>
+            <repeat childId="2831-33b9-998f-0bcd" childName="&gt; Buy Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="967b-bfa2-6dd8-adc5" type="decrement" value="1">
+          <repeats>
+            <repeat childId="955d-d57f-84d0-e6d0" childName="&gt; Lost Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="663b-d2de-e1ae-5536" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7c2f-b6b4-4b2e-6bbd" childName="&gt; Sell Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="663b-d2de-e1ae-5536" type="increment" value="1">
+          <repeats>
+            <repeat childId="d651-aa05-6df1-b3cb" childName="&gt; Obtained Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="663b-d2de-e1ae-5536" type="increment" value="1">
+          <repeats>
+            <repeat childId="2831-33b9-998f-0bcd" childName="&gt; Buy Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="663b-d2de-e1ae-5536" type="decrement" value="1">
+          <repeats>
+            <repeat childId="955d-d57f-84d0-e6d0" childName="&gt; Lost Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="663b-d2de-e1ae-5536" type="decrement" value="1">
+          <repeats>
+            <repeat childId="6493-c6ff-2148-34b0" childName="&gt; Used Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="967b-bfa2-6dd8-adc5" type="decrement" value="1">
+          <repeats>
+            <repeat childId="6493-c6ff-2148-34b0" childName="&gt; Used Potion of Iron Mind" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Potion of Preservation" id="1f82-9271-4e5e-28ab" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ef66-4564-319d-e463" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-100"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Potion of Preservation" id="bfde-271a-bed9-26f6" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="3b4d-35ac-52dc-1043" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Potion of Preservation" id="a359-45f2-57a4-a3ef" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ed47-0fbc-c014-978b" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Potion of Preservation" id="8078-cf13-483e-0ac7" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="037e-6fb4-9c33-49ab" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Potion of Preservation" id="f7f2-81e0-3886-9ce6" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="3c7e-bd70-050f-f3f7" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Potion of Preservation" id="b57a-cec7-40d3-f622" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="d0c4-0628-551e-83f3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="fe5e-af7b-edaf-e350" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="fe5e-af7b-edaf-e350" type="increment" value="1">
+          <repeats>
+            <repeat childId="a359-45f2-57a4-a3ef" childName="&gt; Obtained Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="fe5e-af7b-edaf-e350" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8078-cf13-483e-0ac7" childName="&gt; Sell Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="fe5e-af7b-edaf-e350" type="increment" value="1">
+          <repeats>
+            <repeat childId="1f82-9271-4e5e-28ab" childName="&gt; Buy Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="fe5e-af7b-edaf-e350" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bfde-271a-bed9-26f6" childName="&gt; Lost Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d0c4-0628-551e-83f3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="8078-cf13-483e-0ac7" childName="&gt; Sell Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d0c4-0628-551e-83f3" type="increment" value="1">
+          <repeats>
+            <repeat childId="a359-45f2-57a4-a3ef" childName="&gt; Obtained Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d0c4-0628-551e-83f3" type="increment" value="1">
+          <repeats>
+            <repeat childId="1f82-9271-4e5e-28ab" childName="&gt; Buy Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d0c4-0628-551e-83f3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bfde-271a-bed9-26f6" childName="&gt; Lost Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d0c4-0628-551e-83f3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f7f2-81e0-3886-9ce6" childName="&gt; Used Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="fe5e-af7b-edaf-e350" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f7f2-81e0-3886-9ce6" childName="&gt; Used Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Potion of Preservation" id="02b2-3b16-9afa-facf" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="9d6a-34f6-3035-219f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="f8a9-2f5b-2d6b-0060" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="b57a-cec7-40d3-f622" childName="QTY Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="f8a9-2f5b-2d6b-0060" type="increment" value="1">
+          <repeats>
+            <repeat childId="b57a-cec7-40d3-f622" childName="QTY Potion of Preservation" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Potion of Preservation" id="18bd-296e-8a8d-6e7a" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">May be used on any figure, other than a wizard, who died in the previous game. This potion preserves the figure for the next five games. After each of the next five games, a wizard may use an elixir of life potion or a Miraculous Cure spell on the preserved figure. While a figure is preserved, it does not count as a member of the warband for the purpose of calculating maximum warband size, but will do so if brought back to life. A wizard may not hire another apprentice if they have one preserved. If, after the fifth game, the preserved figure has not been brought back to life, it is dead, and should be removed from the Wizard Sheet.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Potion of Restoration" id="afca-12d2-1d25-7aec" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="17b0-0b39-2462-5415" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-100"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Potion of Restoration" id="f423-b44f-1c77-9476" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ac07-e61e-1a57-6ad3" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Potion of Restoration" id="188a-17a8-9e6a-e455" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="69a8-1dfb-6599-0865" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Potion of Restoration" id="a154-bc0e-ed81-5205" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="fad9-0b84-4927-b534" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Potion of Restoration" id="f369-0815-c0f6-1767" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="801f-4bc8-b7df-2ec2" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Potion of Restoration" id="17af-62d6-c5d7-a0ff" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="aa98-5ec2-efed-8681" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="a018-87bc-1e52-9dc9" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="a018-87bc-1e52-9dc9" type="increment" value="1">
+          <repeats>
+            <repeat childId="188a-17a8-9e6a-e455" childName="&gt; Obtained Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="a018-87bc-1e52-9dc9" type="decrement" value="1">
+          <repeats>
+            <repeat childId="a154-bc0e-ed81-5205" childName="&gt; Sell Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="a018-87bc-1e52-9dc9" type="increment" value="1">
+          <repeats>
+            <repeat childId="afca-12d2-1d25-7aec" childName="&gt; Buy Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="a018-87bc-1e52-9dc9" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f423-b44f-1c77-9476" childName="&gt; Lost Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="aa98-5ec2-efed-8681" type="decrement" value="1">
+          <repeats>
+            <repeat childId="a154-bc0e-ed81-5205" childName="&gt; Sell Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="aa98-5ec2-efed-8681" type="increment" value="1">
+          <repeats>
+            <repeat childId="188a-17a8-9e6a-e455" childName="&gt; Obtained Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="aa98-5ec2-efed-8681" type="increment" value="1">
+          <repeats>
+            <repeat childId="afca-12d2-1d25-7aec" childName="&gt; Buy Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="aa98-5ec2-efed-8681" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f423-b44f-1c77-9476" childName="&gt; Lost Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="aa98-5ec2-efed-8681" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f369-0815-c0f6-1767" childName="&gt; Used Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="a018-87bc-1e52-9dc9" type="decrement" value="1">
+          <repeats>
+            <repeat childId="f369-0815-c0f6-1767" childName="&gt; Used Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Potion of Restoration" id="494b-935b-9939-8ab8" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="f631-f427-7b13-bd94" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="e3ce-02df-28aa-f607" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="17af-62d6-c5d7-a0ff" childName="QTY Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="e3ce-02df-28aa-f607" type="increment" value="1">
+          <repeats>
+            <repeat childId="17af-62d6-c5d7-a0ff" childName="QTY Potion of Restoration" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Potion of Restoration" id="6928-4955-7268-58b5" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Drinker is immediately restored to its starting Health and is cured of any poison or temporary stat reductions. May also be used after a game to cure the figure of any permanent injuries.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Shatterstar Draught" id="2c1b-3150-7dba-a43c" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="d714-41bd-63dd-9bdf" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Shatterstar Draught" id="862a-7c45-7b49-b552" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="b423-c9df-1f99-fe35" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Shatterstar Draught" id="8474-40b1-8133-bebd" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="2682-df89-d116-0d83" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Shatterstar Draught" id="857c-192e-e46b-b403" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="94fc-1e26-9deb-d77a" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Shatterstar Draught" id="b975-6ab2-9b45-401c" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4479-4682-3320-a976" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Shatterstar Draught" id="51f5-662a-8d07-0d53" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1620-bb20-6432-e3b7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="b8c2-3c12-fede-ba2a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="b8c2-3c12-fede-ba2a" type="increment" value="1">
+          <repeats>
+            <repeat childId="8474-40b1-8133-bebd" childName="&gt; Obtained Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b8c2-3c12-fede-ba2a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="857c-192e-e46b-b403" childName="&gt; Sell Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b8c2-3c12-fede-ba2a" type="increment" value="1">
+          <repeats>
+            <repeat childId="2c1b-3150-7dba-a43c" childName="&gt; Buy Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b8c2-3c12-fede-ba2a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="862a-7c45-7b49-b552" childName="&gt; Lost Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1620-bb20-6432-e3b7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="857c-192e-e46b-b403" childName="&gt; Sell Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1620-bb20-6432-e3b7" type="increment" value="1">
+          <repeats>
+            <repeat childId="8474-40b1-8133-bebd" childName="&gt; Obtained Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1620-bb20-6432-e3b7" type="increment" value="1">
+          <repeats>
+            <repeat childId="2c1b-3150-7dba-a43c" childName="&gt; Buy Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1620-bb20-6432-e3b7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="862a-7c45-7b49-b552" childName="&gt; Lost Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1620-bb20-6432-e3b7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="b975-6ab2-9b45-401c" childName="&gt; Used Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="b8c2-3c12-fede-ba2a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="b975-6ab2-9b45-401c" childName="&gt; Used Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Shatterstar Draught" id="305d-3760-cfc2-8f94" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="9d3f-6afc-19ff-213a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="bb65-c2df-ab8b-096f" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="51f5-662a-8d07-0d53" childName="QTY Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="bb65-c2df-ab8b-096f" type="increment" value="1">
+          <repeats>
+            <repeat childId="51f5-662a-8d07-0d53" childName="QTY Shatterstar Draught" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Shatterstar Draught" id="3d7f-4b47-0bbf-a2cd" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">If a figure drinks this potion, and then casts a spell during the same activation, then the figure may attempt to cast that spell twice. The attempts should be made one right after another. Each attempt may have a separate target, both of which must be declared before any rolls are made.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Shrinking Potion" id="5225-a528-9994-8844" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="0754-5d97-aaee-63d7" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-50"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Shrinking Potion" id="51ea-5f44-b64b-71c1" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="8b16-1b2f-65d0-bd81" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Shrinking Potion" id="2191-d0d7-7b51-017f" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="602f-0087-0890-51fd" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Shrinking Potion" id="3b7a-c46c-fbbd-cfa0" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="602a-3398-8be5-2677" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Shrinking Potion" id="e488-c2c1-9287-2d8d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="9087-f5da-8c7f-e71c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Shrinking Potion" id="8834-9f36-dc1a-3190" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="894f-b755-9233-65df" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="8cb8-ee1b-69c1-d288" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="8cb8-ee1b-69c1-d288" type="increment" value="1">
+          <repeats>
+            <repeat childId="2191-d0d7-7b51-017f" childName="&gt; Obtained Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8cb8-ee1b-69c1-d288" type="decrement" value="1">
+          <repeats>
+            <repeat childId="3b7a-c46c-fbbd-cfa0" childName="&gt; Sell Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8cb8-ee1b-69c1-d288" type="increment" value="1">
+          <repeats>
+            <repeat childId="5225-a528-9994-8844" childName="&gt; Buy Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8cb8-ee1b-69c1-d288" type="decrement" value="1">
+          <repeats>
+            <repeat childId="51ea-5f44-b64b-71c1" childName="&gt; Lost Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="894f-b755-9233-65df" type="decrement" value="1">
+          <repeats>
+            <repeat childId="3b7a-c46c-fbbd-cfa0" childName="&gt; Sell Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="894f-b755-9233-65df" type="increment" value="1">
+          <repeats>
+            <repeat childId="2191-d0d7-7b51-017f" childName="&gt; Obtained Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="894f-b755-9233-65df" type="increment" value="1">
+          <repeats>
+            <repeat childId="5225-a528-9994-8844" childName="&gt; Buy Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="894f-b755-9233-65df" type="decrement" value="1">
+          <repeats>
+            <repeat childId="51ea-5f44-b64b-71c1" childName="&gt; Lost Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="894f-b755-9233-65df" type="decrement" value="1">
+          <repeats>
+            <repeat childId="e488-c2c1-9287-2d8d" childName="&gt; Used Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8cb8-ee1b-69c1-d288" type="decrement" value="1">
+          <repeats>
+            <repeat childId="e488-c2c1-9287-2d8d" childName="&gt; Used Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Shrinking Potion" id="5e27-227a-92e6-c800" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="55a6-4aa2-1129-9e10" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="5a74-ac85-06ac-ab1d" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="8834-9f36-dc1a-3190" childName="QTY Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="5a74-ac85-06ac-ab1d" type="increment" value="1">
+          <repeats>
+            <repeat childId="8834-9f36-dc1a-3190" childName="QTY Shrinking Potion" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Shrinking Potion" id="6514-a2a8-db80-aa36" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">A figure carrying a treasure may use the potion to shrink it down to a size that will fit in a pocket. This figure no longer suffers any penalties to Move, Fight, or swimming for carrying this treasure. It may even carry a second treasure token. If the effect of this potion is cancelled while the figure is carrying two treasures, it must choose one and immediately drop it. If the shrunk treasure is dropped for an reason, it returns to its normal size.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="&lt; Accomplishments" id="bb8e-2317-8baf-5a7b" collective="false" hidden="false" import="true">
@@ -49628,6 +51069,17 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Cordial of Clearsight" id="067e-b2e4-31e9-184c" hidden="false" import="true" targetId="e23b-6f57-5fb9-a190" type="selectionEntry"/>
             <entryLink name="Cordial of Empowerment" id="527f-d677-921e-d152" hidden="false" import="true" targetId="1f63-e951-64b7-ca32" type="selectionEntry"/>
             <entryLink name="Elixir of the Chameleon" id="8dbc-841e-a5aa-a468" hidden="false" import="true" targetId="2084-143c-9a06-2a5c" type="selectionEntry"/>
+            <entryLink name="Ethereal Vacuum" id="de78-add3-e60b-4fb2" hidden="false" import="true" targetId="3165-6d4e-3bb1-4182" type="selectionEntry"/>
+            <entryLink name="Philtre of Fairy Dust" id="2a92-018c-1bd9-5eef" hidden="false" import="true" targetId="2bde-2d55-6467-8676" type="selectionEntry"/>
+            <entryLink name="Philtre of Fury" id="cfa3-01a6-cd53-a42d" hidden="false" import="true" targetId="6fb2-3eab-633c-8e5c" type="selectionEntry"/>
+            <entryLink name="Poison" id="e3ad-d762-1d4e-e1cb" hidden="false" import="true" targetId="beac-fc8c-a821-3b4a" type="selectionEntry"/>
+            <entryLink name="Potion of Elemental Absorption" id="0f0e-60d4-282e-4696" hidden="false" import="true" targetId="e662-1e1a-8f0c-9f5f" type="selectionEntry"/>
+            <entryLink name="Potion of Fire Breath" id="6e1d-b3dc-86fe-091e" hidden="false" import="true" targetId="91ae-573b-0924-b70e" type="selectionEntry"/>
+            <entryLink name="Potion of Iron Mind" id="4b6b-d84d-5675-73f8" hidden="false" import="true" targetId="d017-b5d6-ad0c-65f9" type="selectionEntry"/>
+            <entryLink name="Potion of Preservation" id="b9e5-e51c-b780-22ba" hidden="false" import="true" targetId="02b2-3b16-9afa-facf" type="selectionEntry"/>
+            <entryLink name="Potion of Restoration" id="a467-7353-79a2-650c" hidden="false" import="true" targetId="494b-935b-9939-8ab8" type="selectionEntry"/>
+            <entryLink name="Shatterstar Draught" id="5797-e412-ef53-046d" hidden="false" import="true" targetId="305d-3760-cfc2-8f94" type="selectionEntry"/>
+            <entryLink name="Shrinking Potion" id="526b-bdf6-5057-c1f3" hidden="false" import="true" targetId="5e27-227a-92e6-c800" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="&lt; Magic Weapons and Armour &gt;" id="6f06-10f3-cf0f-755c" collective="false" hidden="false" import="true">
@@ -51539,6 +52991,149 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Sell Elixir of the Chameleon" id="fe9c-553c-1686-106c" hidden="false" import="true" targetId="8d1b-e54f-7a9a-bf56" type="selectionEntry"/>
             <entryLink name="&gt; Used Elixir of the Chameleon" id="e9df-5855-618b-3647" hidden="false" import="true" targetId="e4f0-1e51-a566-2211" type="selectionEntry"/>
             <entryLink name="QTY Elixir of the Chameleon" id="3b63-17d9-7c93-e30b" hidden="false" import="true" targetId="f602-829e-2708-fe92" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Ethereal Vacuum" id="f25f-90f3-f1ac-05ec" hidden="false">
+          <constraints>
+            <constraint id="f398-df93-5cdc-8373" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Ethereal Vacuum" id="09ec-070e-9419-915a" hidden="false" import="true" targetId="cd60-6c63-c899-e224" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Ethereal Vacuum" id="5fa5-e949-285b-56fd" hidden="false" import="true" targetId="4809-5aca-ca9a-3250" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Ethereal Vacuum" id="6bb0-17f5-822d-1e65" hidden="false" import="true" targetId="7a09-e5d3-ae17-6b17" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Ethereal Vacuum" id="e637-8248-d69d-6c1c" hidden="false" import="true" targetId="619e-f4ae-ca06-033d" type="selectionEntry"/>
+            <entryLink name="&gt; Used Ethereal Vacuum" id="cae0-b151-507c-6aec" hidden="false" import="true" targetId="9b41-1748-bb31-c29f" type="selectionEntry"/>
+            <entryLink name="QTY Ethereal Vacuum" id="ac79-0fb0-ed07-0dcf" hidden="false" import="true" targetId="2525-0f07-f299-45f4" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Philtre of Fairy Dust" id="4743-7b41-eb61-9ccd" hidden="false">
+          <constraints>
+            <constraint id="ddb0-03f3-daf7-0e1e" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Philtre of Fairy Dust" id="b066-e2dd-a24a-5a24" hidden="false" import="true" targetId="6b49-19ac-e367-e593" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Philtre of Fairy Dust" id="2255-31b1-ac89-1769" hidden="false" import="true" targetId="0443-1a4d-2738-f05d" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Philtre of Fairy Dust" id="5ce8-dc57-eb04-e544" hidden="false" import="true" targetId="93e6-d051-84b8-1d2c" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Philtre of Fairy Dust" id="d230-ec1c-5384-03db" hidden="false" import="true" targetId="ddb1-cf97-5529-d401" type="selectionEntry"/>
+            <entryLink name="&gt; Used Philtre of Fairy Dust" id="485d-6ec5-9636-21fa" hidden="false" import="true" targetId="771f-dc62-ff23-1b51" type="selectionEntry"/>
+            <entryLink name="QTY Philtre of Fairy Dust" id="047d-37d9-4e05-4e26" hidden="false" import="true" targetId="e536-1b67-82bd-1d9b" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Philtre of Fury" id="5c62-d83f-af19-ae5c" hidden="false">
+          <constraints>
+            <constraint id="30de-63cb-4d30-423d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Philtre of Fury" id="6571-f3ab-dd7d-90d9" hidden="false" import="true" targetId="b7e3-95c6-3a5d-ce23" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Philtre of Fury" id="d9dd-1f4d-4270-9a5d" hidden="false" import="true" targetId="d552-3e45-b0d6-d0b3" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Philtre of Fury" id="65c3-ed58-be2f-7dd5" hidden="false" import="true" targetId="8cdb-e832-3376-e364" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Philtre of Fury" id="92ab-8f5e-b880-f92d" hidden="false" import="true" targetId="5fbb-c6df-d9b2-0492" type="selectionEntry"/>
+            <entryLink name="&gt; Used Philtre of Fury" id="e33a-5a35-5a0f-e5ff" hidden="false" import="true" targetId="17ae-7664-1289-7db4" type="selectionEntry"/>
+            <entryLink name="QTY Philtre of Fury" id="91da-89e1-e957-f21a" hidden="false" import="true" targetId="41e6-d3a5-7284-5985" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Poison" id="1265-3a4b-1a77-0e9a" hidden="false">
+          <constraints>
+            <constraint id="fc5a-3ec3-90c8-774f" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Poison" id="4bc0-789c-65d9-7ba0" hidden="false" import="true" targetId="691f-1dd0-b221-66c3" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Poison" id="9c9a-0a45-095d-f294" hidden="false" import="true" targetId="bec8-ba44-5328-41d0" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Poison" id="6ac4-7e2a-c276-ce84" hidden="false" import="true" targetId="3386-1608-f277-99b9" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Poison" id="1268-6a0f-c39e-1b35" hidden="false" import="true" targetId="fad7-285c-a11d-1fca" type="selectionEntry"/>
+            <entryLink name="&gt; Used Poison" id="d040-8144-f3cb-0e73" hidden="false" import="true" targetId="0ceb-9553-5a58-5cb9" type="selectionEntry"/>
+            <entryLink name="QTY Poison" id="7c16-0a82-8433-ec70" hidden="false" import="true" targetId="6c08-a001-45da-fba2" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Potion of Elemental Absorption" id="3fa7-15eb-3c3e-6b2d" hidden="false">
+          <constraints>
+            <constraint id="b0dc-ff88-cdc5-4727" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Potion of Elemental Absorption" id="4946-5d1a-4ee4-3e5f" hidden="false" import="true" targetId="e468-a1f8-016d-8126" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Potion of Elemental Absorption" id="d848-6278-83c9-3843" hidden="false" import="true" targetId="8511-a5c8-6b00-d194" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Potion of Elemental Absorption" id="4549-0a86-6fba-5374" hidden="false" import="true" targetId="bada-ee88-93a4-d44b" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Potion of Elemental Absorption" id="e5b2-74d8-25ca-db2d" hidden="false" import="true" targetId="0b13-17c7-2e28-d493" type="selectionEntry"/>
+            <entryLink name="&gt; Used Potion of Elemental Absorption" id="a612-8633-1378-ab6e" hidden="false" import="true" targetId="f766-2d0c-42d5-3398" type="selectionEntry"/>
+            <entryLink name="QTY Potion of Elemental Absorption" id="c08b-66de-faa4-7af0" hidden="false" import="true" targetId="ea3f-3898-d3c1-f2b5" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Potion of Fire Breath" id="0c44-8f02-f2ca-46be" hidden="false">
+          <constraints>
+            <constraint id="7182-8ab3-c737-0b4f" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Potion of Fire Breath" id="7e6c-d41b-872a-6738" hidden="false" import="true" targetId="4999-9c3b-3ae3-895b" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Potion of Fire Breath" id="6661-fade-0a6e-eb70" hidden="false" import="true" targetId="36e1-aaaf-6edf-a136" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Potion of Fire Breath" id="928e-6cc1-01cb-5850" hidden="false" import="true" targetId="9e10-ff6e-dbe0-c81a" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Potion of Fire Breath" id="b642-d130-11f8-bccd" hidden="false" import="true" targetId="ec17-7721-6a06-78c2" type="selectionEntry"/>
+            <entryLink name="&gt; Used Potion of Fire Breath" id="15cb-6695-c4ce-0e93" hidden="false" import="true" targetId="7fc2-1abe-8094-d526" type="selectionEntry"/>
+            <entryLink name="QTY Potion of Fire Breath" id="53db-6571-ed39-e8a1" hidden="false" import="true" targetId="9359-4611-d130-ab95" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Potion of Iron Mind" id="46ef-8194-a15b-732d" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="20ed-fb31-432a-47c1" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Obtained Potion of Iron Mind" id="403f-dc61-97d6-fd31" collective="false" hidden="false" import="true" targetId="d651-aa05-6df1-b3cb" type="selectionEntry"/>
+            <entryLink name="&gt; Buy Potion of Iron Mind" id="3c0c-d3bd-ea26-39d8" collective="false" hidden="false" import="true" targetId="2831-33b9-998f-0bcd" type="selectionEntry"/>
+            <entryLink name="&gt; Used Potion of Iron Mind" id="cae4-299a-3bc4-477b" collective="false" hidden="false" import="true" targetId="6493-c6ff-2148-34b0" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Potion of Iron Mind" id="0a9d-5348-09f7-fce4" collective="false" hidden="false" import="true" targetId="7c2f-b6b4-4b2e-6bbd" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Potion of Iron Mind" id="8731-c25a-5142-296d" collective="false" hidden="false" import="true" targetId="955d-d57f-84d0-e6d0" type="selectionEntry"/>
+            <entryLink name="QTY Potion of Iron Mind" id="75aa-2bcb-b618-5b4c" collective="false" hidden="false" import="true" targetId="0bb8-a4cc-f180-b327" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Potion of Preservation" id="7c54-74dc-a9f4-1f72" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="0cba-3f44-3ab2-0bc4" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Obtained Potion of Preservation" id="4590-7a5b-9268-6baa" collective="false" hidden="false" import="true" targetId="a359-45f2-57a4-a3ef" type="selectionEntry"/>
+            <entryLink name="&gt; Buy Potion of Preservation" id="3604-56b5-4f0b-72cf" collective="false" hidden="false" import="true" targetId="1f82-9271-4e5e-28ab" type="selectionEntry"/>
+            <entryLink name="&gt; Used Potion of Preservation" id="de0b-a5ce-74eb-7b93" collective="false" hidden="false" import="true" targetId="f7f2-81e0-3886-9ce6" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Potion of Preservation" id="6b39-d10b-dfd7-f24b" collective="false" hidden="false" import="true" targetId="8078-cf13-483e-0ac7" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Potion of Preservation" id="3ddf-408d-1a2f-d6af" collective="false" hidden="false" import="true" targetId="bfde-271a-bed9-26f6" type="selectionEntry"/>
+            <entryLink name="QTY Potion of Preservation" id="e4d5-e199-6cc9-b9e6" collective="false" hidden="false" import="true" targetId="b57a-cec7-40d3-f622" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Potion of Restoration" id="c1bf-cde2-1aa6-cb4f" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="1541-529f-f239-b3bb" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Obtained Potion of Restoration" id="2e86-cf37-6973-ee8a" collective="false" hidden="false" import="true" targetId="188a-17a8-9e6a-e455" type="selectionEntry"/>
+            <entryLink name="&gt; Buy Potion of Restoration" id="6c0b-5276-7d26-82e6" collective="false" hidden="false" import="true" targetId="afca-12d2-1d25-7aec" type="selectionEntry"/>
+            <entryLink name="&gt; Used Potion of Restoration" id="17e9-8885-624f-2875" collective="false" hidden="false" import="true" targetId="f369-0815-c0f6-1767" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Potion of Restoration" id="303f-11ce-d4a1-99f2" collective="false" hidden="false" import="true" targetId="a154-bc0e-ed81-5205" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Potion of Restoration" id="50ce-8502-0d6c-a2c1" collective="false" hidden="false" import="true" targetId="f423-b44f-1c77-9476" type="selectionEntry"/>
+            <entryLink name="QTY Potion of Restoration" id="e7f5-ddcf-8d85-bb51" collective="false" hidden="false" import="true" targetId="17af-62d6-c5d7-a0ff" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Shatterstar Draught" id="1e42-5028-981c-27da" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="3030-16de-5b87-4790" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Obtained Shatterstar Draught" id="513b-630f-dedd-dc99" collective="false" hidden="false" import="true" targetId="8474-40b1-8133-bebd" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Shatterstar Draught" id="2ae0-5758-9c5d-227f" collective="false" hidden="false" import="true" targetId="857c-192e-e46b-b403" type="selectionEntry"/>
+            <entryLink name="&gt; Used Shatterstar Draught" id="6272-0a6a-f431-0db9" collective="false" hidden="false" import="true" targetId="b975-6ab2-9b45-401c" type="selectionEntry"/>
+            <entryLink name="&gt; Buy Shatterstar Draught" id="4241-6934-57f9-bcc1" collective="false" hidden="false" import="true" targetId="2c1b-3150-7dba-a43c" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Shatterstar Draught" id="0a9a-3a60-f0be-decc" collective="false" hidden="false" import="true" targetId="862a-7c45-7b49-b552" type="selectionEntry"/>
+            <entryLink name="QTY Shatterstar Draught" id="9b64-9a18-0cfd-945b" collective="false" hidden="false" import="true" targetId="51f5-662a-8d07-0d53" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Shrinking Potion" id="574b-a95f-90ac-8cd0" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="5566-6db7-8355-0f74" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Obtained Shrinking Potion" id="3cd3-915c-6944-631b" collective="false" hidden="false" import="true" targetId="2191-d0d7-7b51-017f" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Shrinking Potion" id="8890-156a-1561-b105" collective="false" hidden="false" import="true" targetId="3b7a-c46c-fbbd-cfa0" type="selectionEntry"/>
+            <entryLink name="&gt; Used Shrinking Potion" id="d7ea-d7c7-3479-9b12" collective="false" hidden="false" import="true" targetId="e488-c2c1-9287-2d8d" type="selectionEntry"/>
+            <entryLink name="&gt; Buy Shrinking Potion" id="e83a-a2f2-5907-8eff" collective="false" hidden="false" import="true" targetId="5225-a528-9994-8844" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Shrinking Potion" id="3c1b-151c-a94c-c019" collective="false" hidden="false" import="true" targetId="51ea-5f44-b64b-71c1" type="selectionEntry"/>
+            <entryLink name="QTY Shrinking Potion" id="b636-b58c-7f60-d326" collective="false" hidden="false" import="true" targetId="8834-9f36-dc1a-3190" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
