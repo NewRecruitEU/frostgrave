@@ -369,6 +369,8 @@
                 <entryLink name="Drinking Horn of Healing" id="606b-2cec-2bbd-a0d2" collective="false" hidden="false" import="true" targetId="e5f5-fa75-d4d1-a460" type="selectionEntry"/>
                 <entryLink name="Fate Stone" id="b423-1d1f-27ec-82f0" collective="false" hidden="false" import="true" targetId="aea2-b8eb-7a99-c5f8" type="selectionEntry"/>
                 <entryLink name="Horn of Destruction" id="a5e0-ecf8-d4d2-d142" collective="false" hidden="false" import="true" targetId="78bc-f1f3-da22-960e" type="selectionEntry"/>
+                <entryLink name="Construct Hammer" id="5ade-40ea-08c6-e549" hidden="false" import="true" targetId="d8cc-78c8-09cf-7b86" type="selectionEntry"/>
+                <entryLink name="Wand of Light" id="823c-1d12-c887-0bb0" hidden="false" import="true" targetId="0873-9c5f-093d-3042" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Potions &gt;" id="4195-7fe2-3730-cb22" collective="false" hidden="false" import="true">
@@ -686,6 +688,8 @@
                 <entryLink name="Drinking Horn of Healing" id="1d64-fd18-6dea-cf28" collective="false" hidden="false" import="true" targetId="e5f5-fa75-d4d1-a460" type="selectionEntry"/>
                 <entryLink name="Fate Stone" id="dd64-616a-659f-3715" collective="false" hidden="false" import="true" targetId="aea2-b8eb-7a99-c5f8" type="selectionEntry"/>
                 <entryLink name="Horn of Destruction" id="5ada-31ca-e1c6-dcdb" collective="false" hidden="false" import="true" targetId="78bc-f1f3-da22-960e" type="selectionEntry"/>
+                <entryLink name="Construct Hammer" id="7d68-643e-1877-6c99" hidden="false" import="true" targetId="d8cc-78c8-09cf-7b86" type="selectionEntry"/>
+                <entryLink name="Wand of Light" id="992e-46c3-5e8b-4c47" hidden="false" import="true" targetId="0873-9c5f-093d-3042" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Potions &gt;" id="c4f5-3ebc-6597-394d" collective="false" hidden="false" import="true">
@@ -21207,7 +21211,7 @@ example, if they have no open item slot).</description>
       </modifiers>
       <rules>
         <rule name="Fate Stone" id="1098-9ce3-ef9c-f122" hidden="false">
-          <description>Once per game, the bearer of the Fate Stone may re-roll any one die. He may then choose which of the two rolls to use.</description>
+          <description>Once per game, the bearer of the Fate Stone may re-roll any one Casting Roll, Stat Roll, Combat Roll, or Shooting Roll.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -21414,7 +21418,7 @@ example, if they have no open item slot).</description>
       </modifiers>
       <rules>
         <rule name="Gloves of Strength" id="9189-e2f2-1540-4efd" hidden="false">
-          <description>The wearer has a +2 damage modifier on all successful hand-to-hand attacks.</description>
+          <description>The wearer has a +1 damage modifier on all successful hand-to-hand attacks.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -35230,18 +35234,18 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
       <modifiers>
         <modifier field="hidden" type="set" value="false">
           <conditions>
-            <condition childId="4000-4d6c-5f01-7fe3" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+            <condition childId="4000-4d6c-5f01-7fe3" childName="QTY Staff of Casting" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
           </conditions>
         </modifier>
         <modifier field="maxInRoster" type="increment" value="1">
           <repeats>
-            <repeat childId="4000-4d6c-5f01-7fe3" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+            <repeat childId="4000-4d6c-5f01-7fe3" childName="QTY Staff of Casting" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
           </repeats>
         </modifier>
       </modifiers>
       <rules>
         <rule name="Staff of Casting" id="62ac-225c-a1b4-234f" hidden="false">
-          <description>When this item is found, roll on the random spell table to identify a spell. This staff gives a +2 to the casting roll for that specific spell. Note that, if purchasing a Staff of Casting, you must pay its cost before rolling to identify the spell. A Staff of Casting counts as a regular staff for combat purposes.</description>
+          <description>When this item is found, roll on the random spell table to identify a spell. This staff gives a +1 to the casting roll for that specific spell. Note that, if purchasing a Staff of Casting, you must pay its cost before rolling to identify the spell. A Staff of Casting counts as a regular staff for combat purposes.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -37990,6 +37994,224 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Construct Hammer" id="509a-1c1a-2db2-7731" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="27ee-4275-9bcb-d6c2" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-300"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Construct Hammer" id="7311-54b7-1179-8ce3" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1287-9b30-83b6-da2d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Construct Hammer" id="f5bd-0274-0a8a-3a7b" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="bd68-e6e7-3cdb-c0e0" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Construct Hammer" id="9def-b93e-c93b-7abe" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ea99-e0ba-6382-2dee" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="150"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Construct Hammer" id="0872-aa40-c6a8-b094" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="da69-4493-71dd-29b3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="ddb2-f152-685e-6b21" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="ddb2-f152-685e-6b21" type="increment" value="1">
+          <repeats>
+            <repeat childId="f5bd-0274-0a8a-3a7b" childName="&gt; Obtained Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ddb2-f152-685e-6b21" type="decrement" value="1">
+          <repeats>
+            <repeat childId="9def-b93e-c93b-7abe" childName="&gt; Sell Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ddb2-f152-685e-6b21" type="increment" value="1">
+          <repeats>
+            <repeat childId="509a-1c1a-2db2-7731" childName="&gt; Buy Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ddb2-f152-685e-6b21" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7311-54b7-1179-8ce3" childName="&gt; Lost Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="da69-4493-71dd-29b3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="9def-b93e-c93b-7abe" childName="&gt; Sell Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="da69-4493-71dd-29b3" type="increment" value="1">
+          <repeats>
+            <repeat childId="f5bd-0274-0a8a-3a7b" childName="&gt; Obtained Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="da69-4493-71dd-29b3" type="increment" value="1">
+          <repeats>
+            <repeat childId="509a-1c1a-2db2-7731" childName="&gt; Buy Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="da69-4493-71dd-29b3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7311-54b7-1179-8ce3" childName="&gt; Lost Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Construct Hammer" id="d8cc-78c8-09cf-7b86" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="c67a-0482-5da8-2738" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="87fe-a2f9-ba9e-6202" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="0872-aa40-c6a8-b094" childName="QTY Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="87fe-a2f9-ba9e-6202" type="increment" value="1">
+          <repeats>
+            <repeat childId="0872-aa40-c6a8-b094" childName="QTY Construct Hammer" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <rules>
+        <rule name="Construct Hammer" id="6ef5-2d8d-7c90-3bad" hidden="false">
+          <description>This large, enchanted hammer can be fitted to a medium or large construct before or after a game. A construct equipped with this item is treated as carrying a magic weapon and receives an additional +1 damage modifier. A construct may only ever be fitted with one construct hammer.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Wand of Light" id="6adb-39cb-ad72-5602" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="56ae-2ddd-6e65-1ffd" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-600"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Wand of Light" id="1250-9e74-5efd-6658" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="c387-c0b8-f8af-0a6c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Wand of Light" id="8a32-74b4-99a1-2ccd" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="930f-2820-fc05-1ed0" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Wand of Light" id="bc81-6fd2-5de5-318f" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="5a7a-c2c5-1974-b117" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="300"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Wand of Light" id="dcaa-5114-555a-0418" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="2edf-7245-f15c-a6f2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="22e3-5688-cf5c-fc8a" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="22e3-5688-cf5c-fc8a" type="increment" value="1">
+          <repeats>
+            <repeat childId="8a32-74b4-99a1-2ccd" childName="&gt; Obtained Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="22e3-5688-cf5c-fc8a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bc81-6fd2-5de5-318f" childName="&gt; Sell Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="22e3-5688-cf5c-fc8a" type="increment" value="1">
+          <repeats>
+            <repeat childId="6adb-39cb-ad72-5602" childName="&gt; Buy Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="22e3-5688-cf5c-fc8a" type="decrement" value="1">
+          <repeats>
+            <repeat childId="1250-9e74-5efd-6658" childName="&gt; Lost Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="2edf-7245-f15c-a6f2" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bc81-6fd2-5de5-318f" childName="&gt; Sell Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="2edf-7245-f15c-a6f2" type="increment" value="1">
+          <repeats>
+            <repeat childId="8a32-74b4-99a1-2ccd" childName="&gt; Obtained Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="2edf-7245-f15c-a6f2" type="increment" value="1">
+          <repeats>
+            <repeat childId="6adb-39cb-ad72-5602" childName="&gt; Buy Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="2edf-7245-f15c-a6f2" type="decrement" value="1">
+          <repeats>
+            <repeat childId="1250-9e74-5efd-6658" childName="&gt; Lost Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Wand of Light" id="0873-9c5f-093d-3042" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="8c28-f39b-d9e0-3fa5" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="8bdc-6b39-6777-0222" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="dcaa-5114-555a-0418" childName="QTY Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="8bdc-6b39-6777-0222" type="increment" value="1">
+          <repeats>
+            <repeat childId="dcaa-5114-555a-0418" childName="QTY Wand of Light" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <rules>
+        <rule name="Wand of Light" id="822d-6e8f-bfee-af46" hidden="false">
+          <description>Once per game, a figure carrying this wand may roll two dice when attempting to cast a spell and choose which one to use.</description>
+        </rule>
+      </rules>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
@@ -51134,6 +51356,8 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Drinking Horn of Healing" id="84ad-4829-edd3-f82a" collective="false" hidden="false" import="true" targetId="e5f5-fa75-d4d1-a460" type="selectionEntry"/>
             <entryLink name="Fate Stone" id="f373-be04-0a08-a352" collective="false" hidden="false" import="true" targetId="aea2-b8eb-7a99-c5f8" type="selectionEntry"/>
             <entryLink name="Horn of Destruction" id="0ce8-b7ee-e2fa-fe56" collective="false" hidden="false" import="true" targetId="78bc-f1f3-da22-960e" type="selectionEntry"/>
+            <entryLink name="Construct Hammer" id="8bc8-4b3b-2a1c-ac45" hidden="false" import="true" targetId="d8cc-78c8-09cf-7b86" type="selectionEntry"/>
+            <entryLink name="Wand of Light" id="d881-3b71-b0a6-db4b" hidden="false" import="true" targetId="0873-9c5f-093d-3042" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -51212,7 +51436,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Amulet of Resistance" id="efba-6677-25d7-a4e6" collective="false" hidden="false" import="true" targetId="0baf-6ecd-d3bb-8232" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Staff of Power (1) &gt;" id="d2f2-73a6-ee01-5812" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Staff of Power (1) &gt;" id="d2f2-73a6-ee01-5812" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
@@ -51438,6 +51662,30 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Obtained Banner of Courage" id="e150-79fd-7a59-e6c8" collective="false" hidden="false" import="true" targetId="e552-113d-e7e4-791a" type="selectionEntry"/>
             <entryLink name="&gt; Lost Banner of Courage" id="6097-6e5a-0d67-602f" collective="false" hidden="false" import="true" targetId="7556-3e51-6582-04ec" type="selectionEntry"/>
             <entryLink name="QTY Banner of Courage" id="bbd0-58f8-d77f-6b2a" collective="false" hidden="false" import="true" targetId="59fd-c6a8-b748-3573" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="&lt; Construct Hammer &gt;" id="36bf-0eaf-78c4-e2f2" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="6d4d-3168-b6b1-f604" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Construct Hammer" id="1450-4b88-a844-7e5d" collective="false" hidden="false" import="true" targetId="509a-1c1a-2db2-7731" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Construct Hammer" id="adb0-d12f-3ab9-da88" collective="false" hidden="false" import="true" targetId="9def-b93e-c93b-7abe" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Construct Hammer" id="dd12-a4a2-a532-9f73" collective="false" hidden="false" import="true" targetId="f5bd-0274-0a8a-3a7b" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Construct Hammer" id="ea17-d96b-8dc4-f318" collective="false" hidden="false" import="true" targetId="7311-54b7-1179-8ce3" type="selectionEntry"/>
+            <entryLink name="QTY Construct Hammer" id="cc92-2490-26bf-7784" collective="false" hidden="false" import="true" targetId="0872-aa40-c6a8-b094" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="&lt; Wand of Light &gt;" id="a18b-7b21-a6a8-d9d3" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="60bb-2f77-d452-a9ae" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Wand of Light" id="0740-a8ed-bc96-d84b" collective="false" hidden="false" import="true" targetId="6adb-39cb-ad72-5602" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Wand of Light" id="aaaf-8c67-eee6-858c" collective="false" hidden="false" import="true" targetId="bc81-6fd2-5de5-318f" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Wand of Light" id="2c5c-98f9-3d3c-8767" collective="false" hidden="false" import="true" targetId="8a32-74b4-99a1-2ccd" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Wand of Light" id="2de0-a23d-4170-c636" collective="false" hidden="false" import="true" targetId="1250-9e74-5efd-6658" type="selectionEntry"/>
+            <entryLink name="QTY Wand of Light" id="8adc-65ef-e06b-2464" collective="false" hidden="false" import="true" targetId="dcaa-5114-555a-0418" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
