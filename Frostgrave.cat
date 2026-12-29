@@ -2350,8 +2350,8 @@
     </selectionEntry>
     <selectionEntry name="Animate Construct" id="3642-7e3b-9892-d0aa" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="&gt; Additional Soldiers" id="3642-7e3b-9892-d0aa-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
-        <categoryLink name="Soldier/ Creatures" id="0dd3-63ed-296b-1323" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+        <categoryLink name="&gt; Additional Soldiers" id="3642-7e3b-9892-d0aa-fead-a942-31bd-08a3" hidden="false" primary="false" targetId="fead-a942-31bd-08a3"/>
+        <categoryLink name="Soldier/ Creatures" id="0dd3-63ed-296b-1323" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -4633,8 +4633,8 @@ example, if they have no open item slot).</description>
     </selectionEntry>
     <selectionEntry name="Raise Zombie" id="8ddf-6cbb-d3a3-c98a" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="&gt; Additional Soldiers" id="8ddf-6cbb-d3a3-c98a-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
-        <categoryLink name="Soldier/ Creatures" id="4975-5e7f-6bda-77b6" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+        <categoryLink name="&gt; Additional Soldiers" id="8ddf-6cbb-d3a3-c98a-fead-a942-31bd-08a3" hidden="false" primary="false" targetId="fead-a942-31bd-08a3"/>
+        <categoryLink name="Soldier/ Creatures" id="4975-5e7f-6bda-77b6" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -5139,7 +5139,8 @@ example, if they have no open item slot).</description>
     </selectionEntry>
     <selectionEntry name="Summon Demon" id="0e05-3036-a5f6-849e" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="&gt; Additional Soldiers" id="0e05-3036-a5f6-849e-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
+        <categoryLink name="&gt; Additional Soldiers" id="0e05-3036-a5f6-849e-fead-a942-31bd-08a3" hidden="false" primary="false" targetId="fead-a942-31bd-08a3"/>
+        <categoryLink name="Soldier/ Creatures" id="1234-2d9b-b4e9-493a" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -6356,6 +6357,63 @@ example, if they have no open item slot).</description>
       <rules>
         <rule name="Bear" id="fb50-27db-90a7-d131" hidden="false">
           <description>Animal, Large, Strong</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Ice Toad" id="9a02-e7a1-1f29-e67b" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="cac2-e228-9b60-7adc" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="-20"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="ae88-7300-5a18-28df" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Ice Toads" id="d781-b559-b80f-07fd" hidden="false" targetId="89c2-426b-205a-8c85" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Ice Toad" id="5476-4677-93a3-fa9a" hidden="false">
+          <description>Amphibious, Animal, Powerful</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Snow Leopard" id="e868-c0a0-daa3-ef62" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="203f-398e-87e9-b87b" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="-20"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="0487-d613-580d-460a" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Snow Leopard" id="77bd-3fd1-7535-e5a7" hidden="false" targetId="1b87-a3f2-ec5a-db70" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Snow Leopard" id="4d87-fff5-a528-db7f" hidden="false">
+          <description>Animal, Expert Climber</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Wolf" id="d3b9-6be9-c1b0-66a3" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="fc1d-dcab-e864-ee8e" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="-20"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="0f9a-0727-e96d-ed39" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Wolf" id="36f8-1b14-dd94-ef59" hidden="false" targetId="ff9e-ee7b-28f2-469b" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Wolf" id="84c7-7527-d54a-d9e5" hidden="false">
+          <description>Animal, Pack Hunter</description>
         </rule>
       </rules>
     </selectionEntry>
