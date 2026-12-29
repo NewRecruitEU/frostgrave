@@ -6324,11 +6324,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Bear" id="fca1-975e-16cc-bcd0" hidden="false" targetId="65d4-6114-9a18-c285" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Bear" id="fb50-27db-90a7-d131" hidden="false">
-          <description>Animal, Large, Strong</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Ice Toad" id="9a02-e7a1-1f29-e67b" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6343,11 +6338,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Ice Toads" id="d781-b559-b80f-07fd" hidden="false" targetId="89c2-426b-205a-8c85" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Ice Toad" id="5476-4677-93a3-fa9a" hidden="false">
-          <description>Amphibious, Animal, Powerful</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Snow Leopard" id="e868-c0a0-daa3-ef62" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6362,11 +6352,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Snow Leopard" id="77bd-3fd1-7535-e5a7" hidden="false" targetId="1b87-a3f2-ec5a-db70" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Snow Leopard" id="4d87-fff5-a528-db7f" hidden="false">
-          <description>Animal, Expert Climber</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Wolf" id="d3b9-6be9-c1b0-66a3" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6381,11 +6366,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Wolf" id="36f8-1b14-dd94-ef59" hidden="false" targetId="ff9e-ee7b-28f2-469b" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Wolf" id="84c7-7527-d54a-d9e5" hidden="false">
-          <description>Animal, Pack Hunter</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Zombie" id="939d-2b3e-4df4-81da" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6400,11 +6380,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Zombie" id="c46a-b526-e255-50a5" hidden="false" targetId="c72a-426a-1d62-9c12" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Zombie" id="e766-4bc1-08d0-42dc" hidden="false">
-          <description>Undead</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Imp" id="da5b-1107-a0ec-8218" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6419,11 +6394,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Imp" id="1e74-5900-008c-d5ae" hidden="false" targetId="c8f4-8e8a-e24b-5fe3" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Imp" id="a499-6061-5322-8b6f" hidden="false">
-          <description>Demon</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Minor Demon" id="e4c5-25d7-1985-0db3" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6438,11 +6408,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Minor Demon" id="5514-91bb-d6c8-a128" hidden="false" targetId="4240-c110-777d-010d" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Minor Demon" id="ac8f-d39e-39c9-bf55" hidden="false">
-          <description>Demon</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Major Demon" id="2e0b-a1ce-7146-6598" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6457,11 +6422,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Major Demon" id="a102-5f22-0a3e-b861" hidden="false" targetId="5f81-1178-8853-df25" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Major Demon" id="c77b-a07d-f225-d397" hidden="false">
-          <description>Demon, Large, Strong, True Sight</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Small Construct" id="e7bf-a18b-b87d-ac07" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6476,11 +6436,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Small Construct" id="58ac-569f-caed-79fd" hidden="false" targetId="81f8-7645-92c5-7c75" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Small Construct" id="9142-5a20-9ddf-d697" hidden="false">
-          <description>Construct</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Medium Construct" id="5f46-80b8-c794-5755" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6495,11 +6450,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Medium Construct" id="215d-6c28-41e3-a1c3" hidden="false" targetId="cf8c-28d7-bfd2-4b60" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Medium Construct" id="8654-b3d6-719a-0d4a" hidden="false">
-          <description>Construct</description>
-        </rule>
-      </rules>
     </selectionEntry>
     <selectionEntry name="Large Construct" id="d107-1d78-9803-06ae" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
@@ -6514,11 +6464,6 @@ example, if they have no open item slot).</description>
       <infoLinks>
         <infoLink name="Large Construct" id="39f1-f0a0-c2f9-b26c" hidden="false" targetId="e77d-f05f-79d6-e6ad" type="profile"/>
       </infoLinks>
-      <rules>
-        <rule name="Large Construct" id="9fa0-e526-85ec-eedf" hidden="false">
-          <description>Construct, Large, Strong</description>
-        </rule>
-      </rules>
     </selectionEntry>
   </selectionEntries>
   <sharedProfiles>
@@ -11293,7 +11238,7 @@ example, if they have no open item slot).</description>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">12</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">14</characteristic>
-        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Animal, Large</characteristic>
+        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Animal, Large, Strong</characteristic>
       </characteristics>
     </profile>
     <profile name="Blood Crow" id="d269-ede3-d643-8897" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
@@ -11575,13 +11520,13 @@ example, if they have no open item slot).</description>
     </profile>
     <profile name="Ice Toads" id="89c2-426b-205a-8c85" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
       <characteristics>
-        <characteristic name="M" typeId="b0a8-17cb-2468-7859">3</characteristic>
+        <characteristic name="M" typeId="b0a8-17cb-2468-7859">4</characteristic>
         <characteristic name="F" typeId="d5cb-941f-2259-93dc">+2</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">10</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">5</characteristic>
-        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Powerful Jaws (Ice Toad attacks cause triple damage)</characteristic>
+        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Amphibious, Animal, Powerful</characteristic>
       </characteristics>
     </profile>
     <profile name="Imp" id="c8f4-8e8a-e24b-5fe3" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
@@ -11679,23 +11624,23 @@ example, if they have no open item slot).</description>
     <profile name="Large Construct" id="e77d-f05f-79d6-e6ad" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
       <characteristics>
         <characteristic name="M" typeId="b0a8-17cb-2468-7859">4</characteristic>
-        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+3</characteristic>
+        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+4</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">13</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">14</characteristic>
-        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Construct, Large</characteristic>
+        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Construct, Large, Strong</characteristic>
       </characteristics>
     </profile>
     <profile name="Major Demon" id="5f81-1178-8853-df25" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
       <characteristics>
         <characteristic name="M" typeId="b0a8-17cb-2468-7859">6</characteristic>
-        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+4</characteristic>
+        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+5</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">12</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+6</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">15</characteristic>
-        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Demon, Large (Optional)</characteristic>
+        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Demon, Large, Strong, True Sight</characteristic>
       </characteristics>
     </profile>
     <profile name="Man-at-Arms" id="3043-b6cd-4519-c0e6" hidden="false" typeId="1387-ea5a-ab97-4b97" typeName="1&lt; Soldier">
@@ -11775,7 +11720,7 @@ example, if they have no open item slot).</description>
     <profile name="Medium Construct" id="cf8c-28d7-bfd2-4b60" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
       <characteristics>
         <characteristic name="M" typeId="b0a8-17cb-2468-7859">5</characteristic>
-        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+1</characteristic>
+        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+3</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">12</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
@@ -12330,7 +12275,7 @@ example, if they have no open item slot).</description>
     <profile name="Small Construct" id="81f8-7645-92c5-7c75" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
       <characteristics>
         <characteristic name="M" typeId="b0a8-17cb-2468-7859">6</characteristic>
-        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+0</characteristic>
+        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+1</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">11</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
@@ -12370,12 +12315,12 @@ example, if they have no open item slot).</description>
     <profile name="Snow Leopard" id="1b87-a3f2-ec5a-db70" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
       <characteristics>
         <characteristic name="M" typeId="b0a8-17cb-2468-7859">8</characteristic>
-        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+2</characteristic>
+        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+3</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">10</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+2</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">10</characteristic>
-        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Animal</characteristic>
+        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Animal, Expert Climber</characteristic>
       </characteristics>
     </profile>
     <profile name="Sroll&lt; Crumble" id="9be7-43b8-c813-09ad" hidden="false" typeId="b48d-9fbb-640b-0585" typeName="6&lt; Scrolls">
@@ -12703,13 +12648,13 @@ example, if they have no open item slot).</description>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">10</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">6</characteristic>
-        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Animal</characteristic>
+        <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Animal, Pack Hunter</characteristic>
       </characteristics>
     </profile>
     <profile name="Zombie" id="c72a-426a-1d62-9c12" hidden="false" typeId="2d72-52a0-503b-6623" typeName="1&lt; Soldier/ Creature">
       <characteristics>
         <characteristic name="M" typeId="b0a8-17cb-2468-7859">4</characteristic>
-        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+0</characteristic>
+        <characteristic name="F" typeId="d5cb-941f-2259-93dc">+1</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
         <characteristic name="A" typeId="45c3-f08e-cb48-48ce">12</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
