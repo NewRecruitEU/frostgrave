@@ -371,6 +371,8 @@
                 <entryLink name="Horn of Destruction" id="a5e0-ecf8-d4d2-d142" collective="false" hidden="false" import="true" targetId="78bc-f1f3-da22-960e" type="selectionEntry"/>
                 <entryLink name="Construct Hammer" id="5ade-40ea-08c6-e549" hidden="false" import="true" targetId="d8cc-78c8-09cf-7b86" type="selectionEntry"/>
                 <entryLink name="Wand of Light" id="823c-1d12-c887-0bb0" hidden="false" import="true" targetId="0873-9c5f-093d-3042" type="selectionEntry"/>
+                <entryLink name="Wand of Power (1)" id="6c67-c473-6f8c-648b" hidden="false" import="true" targetId="c3b4-d791-2211-b571" type="selectionEntry"/>
+                <entryLink name="Ring of Transference" id="45cb-c71d-23e4-9348" hidden="false" import="true" targetId="6449-e8d1-afc5-14b3" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Potions &gt;" id="4195-7fe2-3730-cb22" collective="false" hidden="false" import="true">
@@ -402,6 +404,7 @@
                 <entryLink name="Potion of Restoration" id="313e-8e70-db8b-6d80" hidden="false" import="true" targetId="494b-935b-9939-8ab8" type="selectionEntry"/>
                 <entryLink name="Shatterstar Draught" id="6a91-89b1-8a20-c165" hidden="false" import="true" targetId="305d-3760-cfc2-8f94" type="selectionEntry"/>
                 <entryLink name="Shrinking Potion" id="2cd5-129f-9875-e64f" hidden="false" import="true" targetId="5e27-227a-92e6-c800" type="selectionEntry"/>
+                <entryLink name="Bottle of Dreams and Nightmares" id="7d1b-7725-8efc-e892" hidden="false" import="true" targetId="3ac7-14a7-c084-9026" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="bac5-1ae4-5dac-7932" collective="false" hidden="false" import="true">
@@ -690,6 +693,8 @@
                 <entryLink name="Horn of Destruction" id="5ada-31ca-e1c6-dcdb" collective="false" hidden="false" import="true" targetId="78bc-f1f3-da22-960e" type="selectionEntry"/>
                 <entryLink name="Construct Hammer" id="7d68-643e-1877-6c99" hidden="false" import="true" targetId="d8cc-78c8-09cf-7b86" type="selectionEntry"/>
                 <entryLink name="Wand of Light" id="992e-46c3-5e8b-4c47" hidden="false" import="true" targetId="0873-9c5f-093d-3042" type="selectionEntry"/>
+                <entryLink name="Wand of Power (1)" id="2f1a-a011-1e4e-692a" hidden="false" import="true" targetId="c3b4-d791-2211-b571" type="selectionEntry"/>
+                <entryLink name="Ring of Transference" id="c2c6-0eba-44e4-1884" hidden="false" import="true" targetId="6449-e8d1-afc5-14b3" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Potions &gt;" id="c4f5-3ebc-6597-394d" collective="false" hidden="false" import="true">
@@ -721,6 +726,7 @@
                 <entryLink name="Potion of Restoration" id="4303-266c-6a3f-bee4" hidden="false" import="true" targetId="494b-935b-9939-8ab8" type="selectionEntry"/>
                 <entryLink name="Shatterstar Draught" id="086c-3d6b-41a9-aaa6" hidden="false" import="true" targetId="305d-3760-cfc2-8f94" type="selectionEntry"/>
                 <entryLink name="Shrinking Potion" id="0ee0-fc09-e684-bb86" hidden="false" import="true" targetId="5e27-227a-92e6-c800" type="selectionEntry"/>
+                <entryLink name="Bottle of Dreams and Nightmares" id="e4a8-a993-d483-ca98" hidden="false" import="true" targetId="3ac7-14a7-c084-9026" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Scrolls&gt;" id="0f20-b712-7e02-3ef8" collective="false" hidden="false" import="true">
@@ -38213,6 +38219,344 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry name="&gt; Buy Wand of Power (1)" id="fa66-a3ef-697f-f158" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="6058-69b9-f59d-d726" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-300"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Wand of Power (1)" id="bb26-8727-0492-8557" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="e378-1593-2766-1b16" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Wand of Power (1)" id="b215-f17b-799a-1e67" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="5c30-a0eb-52cf-7216" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Wand of Power (1)" id="a255-eb3c-71fb-e59e" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="3ef4-49aa-289c-0240" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="150"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Wand of of Power (1)" id="045f-d8d8-63e0-416e" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="8146-4b60-318f-7138" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="4486-edb1-d801-ef3c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="4486-edb1-d801-ef3c" type="increment" value="1">
+          <repeats>
+            <repeat childId="b215-f17b-799a-1e67" childName="&gt; Obtained Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4486-edb1-d801-ef3c" type="decrement" value="1">
+          <repeats>
+            <repeat childId="a255-eb3c-71fb-e59e" childName="&gt; Sell Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4486-edb1-d801-ef3c" type="increment" value="1">
+          <repeats>
+            <repeat childId="fa66-a3ef-697f-f158" childName="&gt; Buy Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4486-edb1-d801-ef3c" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bb26-8727-0492-8557" childName="&gt; Lost Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8146-4b60-318f-7138" type="decrement" value="1">
+          <repeats>
+            <repeat childId="a255-eb3c-71fb-e59e" childName="&gt; Sell Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8146-4b60-318f-7138" type="increment" value="1">
+          <repeats>
+            <repeat childId="b215-f17b-799a-1e67" childName="&gt; Obtained Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8146-4b60-318f-7138" type="increment" value="1">
+          <repeats>
+            <repeat childId="fa66-a3ef-697f-f158" childName="&gt; Buy Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="8146-4b60-318f-7138" type="decrement" value="1">
+          <repeats>
+            <repeat childId="bb26-8727-0492-8557" childName="&gt; Lost Wand of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Wand of Power (1)" id="c3b4-d791-2211-b571" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="209e-33bc-40b0-d38b" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="a308-7e1c-9580-6801" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="045f-d8d8-63e0-416e" childName="QTY Wand of of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="a308-7e1c-9580-6801" type="increment" value="1">
+          <repeats>
+            <repeat childId="045f-d8d8-63e0-416e" childName="QTY Wand of of Power (1)" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <rules>
+        <rule name="Wand of Power (1)" id="5efb-a5ae-d0aa-1321" hidden="false">
+          <description>Items of power provide a spellcaster with an additional pool from which he can draw to empower a spell or augment a Will roll in the same way as he can using his own Health. The number in brackets is the amount of power that can be drawn from an item before the pool runs dry. So a Staff of Power (3) can be used to increase a single casting roll by +3, three casting rolls by +1 each, or one by +2 and one by +1. This power can be used in conjunction with the spellcaster’s Health to empower a spell. So a wizard needing to increase his casting roll by 5 could use 3 from a Staff of Power and 2 from his own Health.
+Staffs and Rings of Power recharge between games, but Orbs of Power do not regenerate – once it has been tapped for 8 points of additional power it is empty and can’t even be sold. A Staff of Power counts as a regular staff for combat purposes.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Ring of Transference" id="0beb-d87b-a71f-45f6" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="d5d9-7a7a-4fbd-339d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-400"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Ring of Transference" id="c8ef-5b6b-9777-b643" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ae3d-7e11-746e-a556" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Ring of Transference" id="771a-40a3-5fc3-97e1" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="17b7-0987-6194-f259" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Ring of Transference" id="cf6d-0830-6877-1a56" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="59ce-63f5-a139-7441" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="150"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Ring of Transference" id="9be9-4148-179e-da1a" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="d557-4ee8-69d6-0c22" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="9ede-ba93-8833-cab7" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="9ede-ba93-8833-cab7" type="increment" value="1">
+          <repeats>
+            <repeat childId="771a-40a3-5fc3-97e1" childName="&gt; Obtained Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="9ede-ba93-8833-cab7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="cf6d-0830-6877-1a56" childName="&gt; Sell Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="9ede-ba93-8833-cab7" type="increment" value="1">
+          <repeats>
+            <repeat childId="0beb-d87b-a71f-45f6" childName="&gt; Buy Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="9ede-ba93-8833-cab7" type="decrement" value="1">
+          <repeats>
+            <repeat childId="c8ef-5b6b-9777-b643" childName="&gt; Lost Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d557-4ee8-69d6-0c22" type="decrement" value="1">
+          <repeats>
+            <repeat childId="cf6d-0830-6877-1a56" childName="&gt; Sell Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d557-4ee8-69d6-0c22" type="increment" value="1">
+          <repeats>
+            <repeat childId="771a-40a3-5fc3-97e1" childName="&gt; Obtained Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d557-4ee8-69d6-0c22" type="increment" value="1">
+          <repeats>
+            <repeat childId="0beb-d87b-a71f-45f6" childName="&gt; Buy Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="d557-4ee8-69d6-0c22" type="decrement" value="1">
+          <repeats>
+            <repeat childId="c8ef-5b6b-9777-b643" childName="&gt; Lost Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Ring of Transference" id="6449-e8d1-afc5-14b3" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="426b-3c75-9a00-bdd0" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="1664-24db-bbcc-e678" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="9be9-4148-179e-da1a" childName="QTY Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="1664-24db-bbcc-e678" type="increment" value="1">
+          <repeats>
+            <repeat childId="9be9-4148-179e-da1a" childName="QTY Ring of Transference" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <rules>
+        <rule name="Ring of Transference" id="8754-976a-f84f-514a" hidden="false">
+          <description>This ring may only be worn by a spellcaster. Once per game, the wearer of the ring can spend an action to transfer up to 5 points of their own Health to another member of their warband that is in line of sight, on a 1-for-1 basis. So, if the wearer spend 3 Health, they may transfer 3 Health to another warband member. This may not take the other warband member above their starting Health.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Bottle of Dreams and Nightmares" id="c66d-79db-5675-698e" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="3001-065c-616c-f431" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-2000"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Bottle of Dreams and Nightmares" id="219f-23b2-c05b-329f" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="447d-5d57-040a-3b07" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Bottle of Dreams and Nightmares" id="b761-5e35-9380-094d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ab97-0779-bc37-6e71" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Bottle of Dreams and Nightmares" id="baf8-5077-b202-07db" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="ae09-1015-cea5-29db" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="300"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Used Bottle of Dreams and Nightmares" id="8aab-747c-290b-3817" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="a092-42f4-69f9-f755" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="500"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="QTY Bottle of Dreams and Nightmares" id="795c-13f4-5f09-66d3" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="4ae5-d4cd-7bfd-5322" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="f3a8-2f3e-a008-6ddf" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="f3a8-2f3e-a008-6ddf" type="increment" value="1">
+          <repeats>
+            <repeat childId="b761-5e35-9380-094d" childName="&gt; Obtained Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="f3a8-2f3e-a008-6ddf" type="decrement" value="1">
+          <repeats>
+            <repeat childId="baf8-5077-b202-07db" childName="&gt; Sell Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="f3a8-2f3e-a008-6ddf" type="increment" value="1">
+          <repeats>
+            <repeat childId="c66d-79db-5675-698e" childName="&gt; Buy Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="f3a8-2f3e-a008-6ddf" type="decrement" value="1">
+          <repeats>
+            <repeat childId="219f-23b2-c05b-329f" childName="&gt; Lost Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4ae5-d4cd-7bfd-5322" type="decrement" value="1">
+          <repeats>
+            <repeat childId="baf8-5077-b202-07db" childName="&gt; Sell Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4ae5-d4cd-7bfd-5322" type="increment" value="1">
+          <repeats>
+            <repeat childId="b761-5e35-9380-094d" childName="&gt; Obtained Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4ae5-d4cd-7bfd-5322" type="increment" value="1">
+          <repeats>
+            <repeat childId="c66d-79db-5675-698e" childName="&gt; Buy Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="4ae5-d4cd-7bfd-5322" type="decrement" value="1">
+          <repeats>
+            <repeat childId="219f-23b2-c05b-329f" childName="&gt; Lost Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Bottle of Dreams and Nightmares" id="3ac7-14a7-c084-9026" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="2c44-1bcb-004b-935e" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="7429-14c5-74d7-7b5a" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="795c-13f4-5f09-66d3" childName="QTY Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="7429-14c5-74d7-7b5a" type="increment" value="1">
+          <repeats>
+            <repeat childId="795c-13f4-5f09-66d3" childName="QTY Bottle of Dreams and Nightmares" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <profiles>
+        <profile name="Bottle of Dreams and Nightmares" id="2770-f4aa-ffaa-b58f" hidden="false" typeId="6c9d-87e1-9b3a-1e85" typeName="4&lt; Potions">
+          <characteristics>
+            <characteristic name="Effects" typeId="9b44-f22f-a090-5b2a">Can only be used by a wizard before a game. If potion is used, roll one die and add the wizard&apos;s Will Stat. If the score is 12 or more, then the wizard gains an extra 50 experience points after the game. If the score is 11 or less, the wizard has 30 experience points deducted from those earned during the game (this cannot take experience below 0).</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
     <selectionEntryGroup name="&lt; Accomplishments" id="bb8e-2317-8baf-5a7b" collective="false" hidden="false" import="true">
@@ -51302,6 +51646,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Potion of Restoration" id="a467-7353-79a2-650c" hidden="false" import="true" targetId="494b-935b-9939-8ab8" type="selectionEntry"/>
             <entryLink name="Shatterstar Draught" id="5797-e412-ef53-046d" hidden="false" import="true" targetId="305d-3760-cfc2-8f94" type="selectionEntry"/>
             <entryLink name="Shrinking Potion" id="526b-bdf6-5057-c1f3" hidden="false" import="true" targetId="5e27-227a-92e6-c800" type="selectionEntry"/>
+            <entryLink name="Bottle of Dreams and Nightmares" id="b5d0-3138-3b7a-507f" hidden="false" import="true" targetId="3ac7-14a7-c084-9026" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="&lt; Magic Weapons and Armour &gt;" id="6f06-10f3-cf0f-755c" collective="false" hidden="false" import="true">
@@ -51358,6 +51703,8 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Horn of Destruction" id="0ce8-b7ee-e2fa-fe56" collective="false" hidden="false" import="true" targetId="78bc-f1f3-da22-960e" type="selectionEntry"/>
             <entryLink name="Construct Hammer" id="8bc8-4b3b-2a1c-ac45" hidden="false" import="true" targetId="d8cc-78c8-09cf-7b86" type="selectionEntry"/>
             <entryLink name="Wand of Light" id="d881-3b71-b0a6-db4b" hidden="false" import="true" targetId="0873-9c5f-093d-3042" type="selectionEntry"/>
+            <entryLink name="Wand of Power (1)" id="04f1-75cd-858e-fa5c" hidden="false" import="true" targetId="c3b4-d791-2211-b571" type="selectionEntry"/>
+            <entryLink name="Ring of Transference" id="7fe4-ef60-6dae-50db" hidden="false" import="true" targetId="6449-e8d1-afc5-14b3" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -51686,6 +52033,30 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Obtained Wand of Light" id="2c5c-98f9-3d3c-8767" collective="false" hidden="false" import="true" targetId="8a32-74b4-99a1-2ccd" type="selectionEntry"/>
             <entryLink name="&gt; Lost Wand of Light" id="2de0-a23d-4170-c636" collective="false" hidden="false" import="true" targetId="1250-9e74-5efd-6658" type="selectionEntry"/>
             <entryLink name="QTY Wand of Light" id="8adc-65ef-e06b-2464" collective="false" hidden="false" import="true" targetId="dcaa-5114-555a-0418" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="&lt; Wand of Power (1) &gt;" id="d06d-1f4b-f7df-1fbf" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="86a9-8759-d9a5-ecd2" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Wand of Power (1)" id="4f51-da81-cfed-8203" collective="false" hidden="false" import="true" targetId="fa66-a3ef-697f-f158" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Wand of Power (1)" id="75b9-34d7-2a53-d7eb" collective="false" hidden="false" import="true" targetId="a255-eb3c-71fb-e59e" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Wand of Power (1)" id="b2e1-0245-859f-1985" collective="false" hidden="false" import="true" targetId="b215-f17b-799a-1e67" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Wand of Power (1)" id="6ac9-708e-47a3-7b9f" collective="false" hidden="false" import="true" targetId="bb26-8727-0492-8557" type="selectionEntry"/>
+            <entryLink name="QTY Wand of of Power (1)" id="fc77-827f-acd0-3d5f" collective="false" hidden="false" import="true" targetId="045f-d8d8-63e0-416e" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="&lt; Ring of Transference &gt;" id="eb1d-1f6f-b030-8ccf" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="9acb-6994-d67c-9b9c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Ring of Transference" id="591b-e96e-8ed1-5840" collective="false" hidden="false" import="true" targetId="0beb-d87b-a71f-45f6" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Ring of Transference" id="0ac6-ba24-b306-0107" collective="false" hidden="false" import="true" targetId="cf6d-0830-6877-1a56" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Ring of Transference" id="716e-591b-41f2-450a" collective="false" hidden="false" import="true" targetId="771a-40a3-5fc3-97e1" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Ring of Transference" id="cf58-97a5-5b60-1ee9" collective="false" hidden="false" import="true" targetId="c8ef-5b6b-9777-b643" type="selectionEntry"/>
+            <entryLink name="QTY Ring of Transference" id="8f3c-c501-ad17-4965" collective="false" hidden="false" import="true" targetId="9be9-4148-179e-da1a" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -53382,6 +53753,19 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Buy Shrinking Potion" id="e83a-a2f2-5907-8eff" collective="false" hidden="false" import="true" targetId="5225-a528-9994-8844" type="selectionEntry"/>
             <entryLink name="&gt; Lost Shrinking Potion" id="3c1b-151c-a94c-c019" collective="false" hidden="false" import="true" targetId="51ea-5f44-b64b-71c1" type="selectionEntry"/>
             <entryLink name="QTY Shrinking Potion" id="b636-b58c-7f60-d326" collective="false" hidden="false" import="true" targetId="8834-9f36-dc1a-3190" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Bottle of Dreams and Nightmares" id="3a22-85c4-090d-a58d" hidden="false">
+          <constraints>
+            <constraint id="5c3a-b919-1f07-dc97" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Bottle of Dreams and Nightmares" id="4552-6f4d-bed0-e809" hidden="false" import="true" targetId="c66d-79db-5675-698e" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Bottle of Dreams and Nightmares" id="7e87-e563-ca82-a247" hidden="false" import="true" targetId="219f-23b2-c05b-329f" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Bottle of Dreams and Nightmares" id="5683-2c85-23bc-93eb" hidden="false" import="true" targetId="b761-5e35-9380-094d" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Bottle of Dreams and Nightmares" id="ccc0-cffc-39b3-f984" hidden="false" import="true" targetId="baf8-5077-b202-07db" type="selectionEntry"/>
+            <entryLink name="&gt; Used Bottle of Dreams and Nightmares" id="0143-35f7-6bdf-38d4" hidden="false" import="true" targetId="8aab-747c-290b-3817" type="selectionEntry"/>
+            <entryLink name="QTY Bottle of Dreams and Nightmares" id="178d-2688-e3e8-5dd5" hidden="false" import="true" targetId="795c-13f4-5f09-66d3" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
