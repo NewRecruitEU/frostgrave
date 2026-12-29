@@ -2266,6 +2266,7 @@
     <selectionEntry name="Animal Companion" id="a12f-42dd-4a39-4f1f" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Soldiers" id="a12f-42dd-4a39-4f1f-f1ad-01b3-8196-8ce7" hidden="false" primary="true" targetId="f1ad-01b3-8196-8ce7"/>
+        <categoryLink name="Soldier/ Creatures" id="cb61-38f0-0f2b-c15f" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -2350,6 +2351,7 @@
     <selectionEntry name="Animate Construct" id="3642-7e3b-9892-d0aa" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="&gt; Additional Soldiers" id="3642-7e3b-9892-d0aa-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
+        <categoryLink name="Soldier/ Creatures" id="0dd3-63ed-296b-1323" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -5167,9 +5169,6 @@ example, if they have no open item slot).</description>
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Summon Demon" id="5958-7163-69a4-8aae" collective="false" hidden="true" import="true" type="model">
-      <categoryLinks>
-        <categoryLink name="&gt; Additional Soldiers" id="5958-7163-69a4-8aae-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
-      </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
       </constraints>
