@@ -6342,7 +6342,7 @@ example, if they have no open item slot).</description>
     </selectionEntry>
     <selectionEntry name="Bear" id="3569-1ee5-8702-4706" collective="false" hidden="false" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="Soldier/ Creatures" id="e92c-bd28-5fcc-35c1" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+        <categoryLink name="Soldier/ Creatures" id="e92c-bd28-5fcc-35c1" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="-20"/>
