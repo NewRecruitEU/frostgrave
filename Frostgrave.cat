@@ -342,6 +342,7 @@
                 <entryLink name="Two-Handed Weapon F+1" id="f65b-a94a-1f10-30a7" collective="false" hidden="false" import="true" targetId="1367-7d10-2639-77a3" type="selectionEntry"/>
                 <entryLink name="Two-Handed Weapon DM+2" id="bc64-73a0-f402-5884" collective="false" hidden="false" import="true" targetId="14a3-c388-2622-0633" type="selectionEntry"/>
                 <entryLink name="Two-Handed Weapon DM+1" id="7078-1b07-ef07-3352" collective="false" hidden="false" import="true" targetId="9c4b-4611-338a-20e8" type="selectionEntry"/>
+                <entryLink name="Cloak of Night Elemental Absorb" id="4a61-effa-b337-044e" hidden="false" import="true" targetId="f69e-0b55-8122-ceae" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Magic Items &gt;" id="4c68-8def-c6a1-058d" collective="false" hidden="false" import="true">
@@ -664,6 +665,7 @@
                 <entryLink name="Two-Handed Weapon F+1" id="f88c-6e2d-fd2f-5e46" collective="false" hidden="false" import="true" targetId="1367-7d10-2639-77a3" type="selectionEntry"/>
                 <entryLink name="Two-Handed Weapon DM+2" id="85c2-003f-8486-a277" collective="false" hidden="false" import="true" targetId="14a3-c388-2622-0633" type="selectionEntry"/>
                 <entryLink name="Two-Handed Weapon DM+1" id="d470-d88c-d5de-66ae" collective="false" hidden="false" import="true" targetId="9c4b-4611-338a-20e8" type="selectionEntry"/>
+                <entryLink name="Cloak of Night Elemental Absorb" id="c5e3-cf1e-1f57-45bf" hidden="false" import="true" targetId="f69e-0b55-8122-ceae" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
             <selectionEntryGroup name="&lt; Magic Items &gt;" id="c681-4860-7fe3-0900" collective="false" hidden="false" import="true">
@@ -17931,7 +17933,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy Bow DM+2" id="1a26-022b-f4f9-619b" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy Bow DM+1" id="1a26-022b-f4f9-619b" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -17944,7 +17946,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-600"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Candle of Summoning" id="8ca2-7dfb-6f68-e8a3" collective="false" hidden="false" import="true" type="upgrade">
@@ -17960,10 +17962,10 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-400"/>
+        <cost name="pts" typeId="points" value="-600"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy CrossBow DM+2" id="cb1d-fb08-dbe3-a23e" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy CrossBow DM+1" id="cb1d-fb08-dbe3-a23e" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -17976,7 +17978,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-600"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Dagger DM+1" id="5c7d-e4e8-8418-96b1" collective="false" hidden="false" import="true" type="upgrade">
@@ -17984,7 +17986,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Dagger DM+2" id="03db-5e15-8ae8-d2d5" collective="false" hidden="false" import="true" type="upgrade">
@@ -17992,7 +17994,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Dagger F+1" id="453f-774f-b1fd-e165" collective="false" hidden="false" import="true" type="upgrade">
@@ -18000,7 +18002,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Bottle of Burrowing" id="6ab9-1965-c602-c126" collective="false" hidden="false" import="true" type="upgrade">
@@ -18067,7 +18069,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy Hand Weapon DM+2" id="4dca-d9ae-8ea2-5bea" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy Hand Weapon DM+1" id="4dca-d9ae-8ea2-5bea" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18083,7 +18085,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy Hand Weapon F+2" id="36a6-0854-877d-c6f8" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy Hand Weapon W+2" id="36a6-0854-877d-c6f8" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18104,15 +18106,15 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-600"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy Mail Armour A+1" id="dbbf-1d31-01ac-d93b" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy Mail Armour Elemental Absorb" id="dbbf-1d31-01ac-d93b" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-400"/>
+        <cost name="pts" typeId="points" value="-800"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Orb of Power (6)" id="3644-63fc-4e09-4431" collective="false" hidden="false" import="true" type="upgrade">
@@ -18184,7 +18186,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-400"/>
+        <cost name="pts" typeId="points" value="-600"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Ring of Slow Fall" id="4e15-1bec-baf4-7e11" collective="false" hidden="false" import="true" type="upgrade">
@@ -18224,7 +18226,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-400"/>
+        <cost name="pts" typeId="points" value="-700"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Staff DM+2" id="2ee3-e938-6f29-849a" collective="false" hidden="false" import="true" type="upgrade">
@@ -18240,7 +18242,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Staff of Casting" id="482b-f9af-ce61-ec24" collective="false" hidden="false" import="true" type="upgrade">
@@ -18280,15 +18282,15 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy Two-Hand Weapon DM+2" id="78d6-fd80-d042-6e8c" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy Two-Hand Weapon W+2" id="78d6-fd80-d042-6e8c" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-400"/>
+        <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Two-Hand Weapon F+1" id="a4d0-6a73-da09-6c94" collective="false" hidden="false" import="true" type="upgrade">
@@ -18296,7 +18298,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Current Injury" id="fe8a-9a3a-047c-56a5" collective="false" hidden="false" import="true" type="upgrade">
@@ -18445,7 +18447,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost Bow DM+2" id="f485-cc52-3223-18d1" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost Bow DM+1" id="f485-cc52-3223-18d1" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18477,7 +18479,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost CrossBow DM+2" id="f3af-c786-0240-486e" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost CrossBow DM+1" id="f3af-c786-0240-486e" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18581,7 +18583,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost Hand Weapon DM+2" id="7d74-b5b0-d39a-4d1a" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost Hand Weapon DM+1" id="7d74-b5b0-d39a-4d1a" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18597,7 +18599,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost Hand Weapon F+2" id="598d-7bf7-8cf6-78c1" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost Hand Weapon W+2" id="598d-7bf7-8cf6-78c1" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18621,7 +18623,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost Mail Armour A+1" id="927b-0f82-1954-f6bb" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost Mail Armour Elemental Absorb" id="927b-0f82-1954-f6bb" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18794,7 +18796,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost Two-Hand Weapon DM+2" id="af88-82e0-7a3c-50d8" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost Two-Hand Weapon W+2" id="af88-82e0-7a3c-50d8" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18842,7 +18844,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained Bow DM+2" id="a4d6-5f6e-3c2d-0ace" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained Bow DM+1" id="a4d6-5f6e-3c2d-0ace" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18874,7 +18876,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained CrossBow DM+2" id="248c-7f45-7aa7-0999" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained CrossBow DM+1" id="248c-7f45-7aa7-0999" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18978,7 +18980,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained Hand Weapon DM+2" id="a6e7-a763-56c5-5cf8" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained Hand Weapon DM+1" id="a6e7-a763-56c5-5cf8" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -18994,7 +18996,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained Hand Weapon F+2" id="d007-dca7-3e92-8182" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained Hand Weapon W+2" id="d007-dca7-3e92-8182" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -19018,7 +19020,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained Mail Armour A+1" id="6fa7-ef11-722e-2639" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained Mail Armour Elemental Absorb" id="6fa7-ef11-722e-2639" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -19191,7 +19193,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained Two-Hand Weapon DM+2" id="6754-0ba1-14b3-2f85" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained Two-Hand Weapon W+2" id="6754-0ba1-14b3-2f85" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -19239,12 +19241,12 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="130"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell Bow DM+2" id="1fa0-4052-5bb6-8528" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell Bow DM+1" id="1fa0-4052-5bb6-8528" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Bow S+1" id="c9be-84fc-e28f-433a" collective="false" hidden="false" import="true" type="upgrade">
@@ -19252,7 +19254,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Candle of Summoning" id="2bf7-9620-ca93-4adb" collective="false" hidden="false" import="true" type="upgrade">
@@ -19268,15 +19270,15 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell CrossBow DM+2" id="2875-40ac-209d-884b" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell CrossBow DM+1" id="2875-40ac-209d-884b" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell CrossBow S+1" id="76ea-5c4b-d000-f02f" collective="false" hidden="false" import="true" type="upgrade">
@@ -19284,7 +19286,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Dagger DM+1" id="783e-3fd4-7c88-6938" collective="false" hidden="false" import="true" type="upgrade">
@@ -19292,7 +19294,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Dagger DM+2" id="88d8-f71b-e614-7570" collective="false" hidden="false" import="true" type="upgrade">
@@ -19300,7 +19302,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Dagger F+1" id="f80a-106e-a21f-e0b7" collective="false" hidden="false" import="true" type="upgrade">
@@ -19308,7 +19310,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Bottle of Burrowing" id="11f2-3fdd-5b0d-8ee0" collective="false" hidden="false" import="true" type="upgrade">
@@ -19375,12 +19377,12 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="150"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell Hand Weapon DM+2" id="2200-8437-0b1c-f822" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell Hand Weapon DM+1" id="2200-8437-0b1c-f822" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Hand Weapon F+1" id="da94-8c6c-18cb-06d6" collective="false" hidden="false" import="true" type="upgrade">
@@ -19388,15 +19390,15 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell Hand Weapon F+2" id="a5b1-49ef-2660-2483" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell Hand Weapon W+2" id="a5b1-49ef-2660-2483" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="250"/>
+        <cost name="pts" typeId="points" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Horn of Destruction" id="da13-3137-0f55-1a71" collective="false" hidden="false" import="true" type="upgrade">
@@ -19412,15 +19414,15 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell Mail Armour A+1" id="76fe-8f87-e1de-3ce0" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell Mail Armour Elemental Absorb" id="76fe-8f87-e1de-3ce0" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Orb of Power (6)" id="08a0-1a13-b8e3-e590" collective="false" hidden="false" import="true" type="upgrade">
@@ -19489,7 +19491,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Ring of Slow Fall" id="beb1-50fe-801d-8636" collective="false" hidden="false" import="true" type="upgrade">
@@ -19529,7 +19531,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="250"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Staff DM+2" id="0cd0-b3c3-87d5-5f0d" collective="false" hidden="false" import="true" type="upgrade">
@@ -19545,7 +19547,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Staff of Casting" id="d516-a1b5-93a1-3c51" collective="false" hidden="false" import="true" type="upgrade">
@@ -19585,15 +19587,15 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="125"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell Two-Hand Weapon DM+2" id="3080-d1ef-67d2-7c3e" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell Two-Hand Weapon W+2" id="3080-d1ef-67d2-7c3e" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="125"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Two-Hand Weapon F+1" id="1b05-ab9f-e000-cbd6" collective="false" hidden="false" import="true" type="upgrade">
@@ -19601,7 +19603,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Bottle of Burrowing" id="c00b-81c2-6784-e4f8" collective="false" hidden="false" import="true" type="upgrade">
@@ -20032,7 +20034,7 @@ example, if they have no open item slot).</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Bow DM+2" id="4ae3-01c7-8025-43ee" collective="false" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Bow DM+1" id="4ae3-01c7-8025-43ee" collective="false" hidden="true" import="true" type="upgrade">
       <constraints>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
         <constraint id="maxInRoster" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
@@ -20356,7 +20358,7 @@ example, if they have no open item slot).</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Crossbow DM+2" id="d204-372b-07aa-8dc6" collective="false" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Crossbow DM+1" id="d204-372b-07aa-8dc6" collective="false" hidden="true" import="true" type="upgrade">
       <constraints>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
         <constraint id="maxInRoster" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
@@ -21489,7 +21491,7 @@ example, if they have no open item slot).</description>
         <infoLink name="Hand Weapon" id="d165-269e-d24c-041f" hidden="false" targetId="4637-482d-399e-72fe" type="profile"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Hand Weapon DM+2" id="835e-4fca-699a-c02d" collective="false" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Hand Weapon DM+1" id="835e-4fca-699a-c02d" collective="false" hidden="true" import="true" type="upgrade">
       <constraints>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
         <constraint id="maxInRoster" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
@@ -21608,7 +21610,7 @@ example, if they have no open item slot).</description>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Hand Weapon F+2" id="dfae-3008-ffa2-8c10" collective="false" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Hand Weapon W+2" id="dfae-3008-ffa2-8c10" collective="false" hidden="true" import="true" type="upgrade">
       <constraints>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
         <constraint id="maxInRoster" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
@@ -22075,7 +22077,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Mail Armour A+1" id="5969-e78b-18ec-c48c" collective="false" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Mail Armour Elemental Absorb" id="5969-e78b-18ec-c48c" collective="false" hidden="true" import="true" type="upgrade">
       <constraints>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
         <constraint id="maxInRoster" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
@@ -22828,7 +22830,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Bow DM+2" id="21e9-91a1-8203-7f03" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Bow DM+1" id="21e9-91a1-8203-7f03" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -23032,7 +23034,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Crossbow DM+2" id="f578-f2e8-e128-4eba" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Crossbow DM+1" id="f578-f2e8-e128-4eba" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -23725,7 +23727,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Hand Weapon DM+2" id="f473-a347-e52b-0795" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Hand Weapon DM+1" id="f473-a347-e52b-0795" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -23827,7 +23829,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Hand Weapon F+2" id="78b1-99d7-c529-cff1" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Hand Weapon W+2" id="78b1-99d7-c529-cff1" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -23980,7 +23982,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Mail Armour A+1" id="b45b-22c8-fa03-fc96" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Mail Armour Elemental Absorb" id="b45b-22c8-fa03-fc96" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -25162,7 +25164,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Two-Handed Weapon DM+2" id="d942-a967-45b8-e4bd" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Two-Handed Weapon W+2" id="d942-a967-45b8-e4bd" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -35660,7 +35662,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="Two-Handed Weapon DM+2" id="14a3-c388-2622-0633" collective="false" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Two-Handed Weapon W+2" id="14a3-c388-2622-0633" collective="false" hidden="true" import="true" type="upgrade">
       <constraints>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
         <constraint id="maxInRoster" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
@@ -38556,6 +38558,110 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </characteristics>
         </profile>
       </profiles>
+    </selectionEntry>
+    <selectionEntry name="&gt; Buy Cloak of Night Elemental Absorb" id="8e85-bc8f-4e6f-0050" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="8ac7-9f1b-8992-c2c0" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-500"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Lost Cloak of Night Elemental Absorb" id="3204-d0e5-dd45-8e46" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="9d52-73ec-d54e-1112" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Obtained Cloak of Night Elemental Absorb" id="b5bf-23b3-6730-3bd3" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="66c5-584d-4513-dbcd" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="&gt; Sell Cloak of Night Elemental Absorb" id="7712-edcf-2425-bea2" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="aad7-e158-498f-739c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="250"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Cloak of Night Elemental Absorb" id="f69e-0b55-8122-ceae" collective="false" hidden="true" import="true" type="upgrade">
+      <constraints>
+        <constraint id="e6d6-d4ee-5989-4fca" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="f6a4-e6d8-edc8-11ad" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="b02f-8d4e-5307-812d" childName="QTY Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="f6a4-e6d8-edc8-11ad" type="increment" value="1">
+          <repeats>
+            <repeat childId="b02f-8d4e-5307-812d" childName="QTY Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+    <selectionEntry name="QTY Cloak of Night Elemental Absorb" id="b02f-8d4e-5307-812d" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1fed-bea5-f120-1fa3" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
+        <constraint id="ef5a-d53c-9f8d-3f6c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <modifiers>
+        <modifier field="ef5a-d53c-9f8d-3f6c" type="increment" value="1">
+          <repeats>
+            <repeat childId="b5bf-23b3-6730-3bd3" childName="&gt; Obtained Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ef5a-d53c-9f8d-3f6c" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7712-edcf-2425-bea2" childName="&gt; Sell Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ef5a-d53c-9f8d-3f6c" type="increment" value="1">
+          <repeats>
+            <repeat childId="8e85-bc8f-4e6f-0050" childName="&gt; Buy Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="ef5a-d53c-9f8d-3f6c" type="decrement" value="1">
+          <repeats>
+            <repeat childId="3204-d0e5-dd45-8e46" childName="&gt; Lost Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1fed-bea5-f120-1fa3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="7712-edcf-2425-bea2" childName="&gt; Sell Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1fed-bea5-f120-1fa3" type="increment" value="1">
+          <repeats>
+            <repeat childId="b5bf-23b3-6730-3bd3" childName="&gt; Obtained Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1fed-bea5-f120-1fa3" type="increment" value="1">
+          <repeats>
+            <repeat childId="8e85-bc8f-4e6f-0050" childName="&gt; Buy Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="1fed-bea5-f120-1fa3" type="decrement" value="1">
+          <repeats>
+            <repeat childId="3204-d0e5-dd45-8e46" childName="&gt; Lost Cloak of Night Elemental Absorb" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+      </modifiers>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
@@ -51674,6 +51780,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="Two-Handed Weapon F+1" id="8ac4-61c2-4aae-8ff4" collective="false" hidden="false" import="true" targetId="1367-7d10-2639-77a3" type="selectionEntry"/>
             <entryLink name="Two-Handed Weapon DM+2" id="0cbc-f77d-d040-566f" collective="false" hidden="false" import="true" targetId="14a3-c388-2622-0633" type="selectionEntry"/>
             <entryLink name="Two-Handed Weapon DM+1" id="554a-af7d-eb63-54d4" collective="false" hidden="false" import="true" targetId="9c4b-4611-338a-20e8" type="selectionEntry"/>
+            <entryLink name="Cloak of Night Elemental Absorb" id="fc9b-4bdb-cd7b-e70e" hidden="false" import="true" targetId="f69e-0b55-8122-ceae" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
         <selectionEntryGroup name="&lt; Magic Items &gt;" id="72b8-b904-7168-8157" collective="false" hidden="false" import="true">
@@ -53168,7 +53275,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Hand Weapon F+1" id="07ed-3094-5095-e4aa" collective="false" hidden="false" import="true" targetId="bb44-cf96-d6aa-f063" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="&lt; Hand Weapon F+2 &gt;" id="573b-1bee-4103-f53b" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Hand Weapon W+2 &gt;" id="573b-1bee-4103-f53b" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
@@ -53180,7 +53287,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Hand Weapon F+2" id="af89-301c-7a74-9b77" collective="false" hidden="false" import="true" targetId="78b1-99d7-c529-cff1" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="&lt; Hand Weapon DM+2 &gt;" id="edb7-5c12-1a6b-6682" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Hand Weapon DM+1 &gt;" id="edb7-5c12-1a6b-6682" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
@@ -53216,7 +53323,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Two-Handed Weapon DM+1" id="534f-6f72-f147-275a" collective="false" hidden="false" import="true" targetId="3e49-5743-f0e1-f37b" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="&lt; Two-Handed Weapon DM+2 &gt;" id="cc26-a5a9-c3e6-94d2" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Two-Handed Weapon W+2 &gt;" id="cc26-a5a9-c3e6-94d2" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
@@ -53240,7 +53347,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Bow S+1" id="0cc5-3c24-9c55-9621" collective="false" hidden="false" import="true" targetId="0ac9-f8a1-130f-c158" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="&lt; Bow DM+2 &gt;" id="e010-fea1-8b86-e748" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Bow DM+1 &gt;" id="e010-fea1-8b86-e748" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
@@ -53264,7 +53371,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Crossbow S+1" id="fd00-8b58-3028-9a08" collective="false" hidden="false" import="true" targetId="34ba-1d9d-e65e-cd38" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="&lt; Crossbow DM+2 &gt;" id="a308-4d97-601b-ef2a" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Crossbow DM+1 &gt;" id="a308-4d97-601b-ef2a" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
@@ -53300,7 +53407,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Ring of Protection A+1" id="a263-d1e1-b0d6-fdfe" collective="false" hidden="false" import="true" targetId="aab7-541a-c837-4b94" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="&lt; Mail Armour A+1 &gt;" id="61e3-1d16-51b3-2cc2" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Mail Armour Elemental Absorb &gt;" id="61e3-1d16-51b3-2cc2" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
@@ -53394,6 +53501,18 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="&gt; Obtained Staff DM+2" id="7904-2087-cd61-4bdb" collective="false" hidden="false" import="true" targetId="55bc-f15b-63ff-9108" type="selectionEntry"/>
             <entryLink name="&gt; Lost Staff DM+2" id="0c44-6190-6799-5839" collective="false" hidden="false" import="true" targetId="90e8-063a-5aec-b5af" type="selectionEntry"/>
             <entryLink name="QTY Staff DM+2" id="426b-5032-e333-4397" collective="false" hidden="false" import="true" targetId="9d78-530b-663c-58ea" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="&lt; Cloak of Night Elemental Absorb &gt;" id="6aa8-ae9e-35fe-bc6d" collective="false" hidden="false" import="true">
+          <constraints>
+            <constraint id="063e-b264-a1c9-1323" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="&gt; Buy Cloak of Night Elemental Absorb" id="a315-a0cb-cb5b-b665" collective="false" hidden="false" import="true" targetId="8e85-bc8f-4e6f-0050" type="selectionEntry"/>
+            <entryLink name="&gt; Sell Cloak of Night Elemental Absorb" id="56ac-85a5-b8c8-ad14" collective="false" hidden="false" import="true" targetId="7712-edcf-2425-bea2" type="selectionEntry"/>
+            <entryLink name="&gt; Obtained Cloak of Night Elemental Absorb" id="e78e-2835-404f-e1e3" collective="false" hidden="false" import="true" targetId="b5bf-23b3-6730-3bd3" type="selectionEntry"/>
+            <entryLink name="&gt; Lost Cloak of Night Elemental Absorb" id="bc3a-9714-8968-d206" collective="false" hidden="false" import="true" targetId="3204-d0e5-dd45-8e46" type="selectionEntry"/>
+            <entryLink name="QTY Cloak of Night Elemental Absorb" id="707a-727d-952c-bea7" collective="false" hidden="false" import="true" targetId="b02f-8d4e-5307-812d" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
