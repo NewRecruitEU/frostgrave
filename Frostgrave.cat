@@ -2900,6 +2900,7 @@ nor can they receive this bonus from another bard.</description>
             <entryLink name="Sarcophagus of Healing" id="edbb-feb0-cbfc-b375" collective="false" hidden="false" import="true" targetId="08d2-798a-ca53-7756" type="selectionEntry"/>
             <entryLink name="Arcane Candle" id="16b7-4a99-2e69-db7c" collective="false" hidden="false" import="true" targetId="d123-b0b1-8db8-35c5" type="selectionEntry"/>
             <entryLink name="Crow Roost" id="2d38-9017-5ecb-4e74" collective="false" hidden="false" import="true" targetId="84fb-26d4-2736-7725" type="selectionEntry"/>
+            <entryLink name="Summoning Candle" id="8403-540b-1f60-b893" collective="false" hidden="false" import="true" targetId="8eb8-1323-a5fb-73d0" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -12380,57 +12381,57 @@ example, if they have no open item slot).</description>
     </profile>
     <profile name="VB&lt; Brewery" id="a736-8506-bbed-68fc" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">There is still some life left in those old casks, and the warband takes full advantage. All soldiers hired by the warband cost 5gc less than the standard price. In addition, the warband gains an additional 10gc after each game through the sale of excess stock. IMPORTANT: If selected remove the cost difference from currently selected soldiers from the &quot;Gc Total Gained&quot;, any soldier selection after selecting this will not need be amended.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">There is still some life left in those old casks, and the warband takes full advantage. All soldiers start each game with +1 Will. Furthermore, the warband gains an additional 20gc after each game through the sale of excess stock.</characteristic>
       </characteristics>
     </profile>
     <profile name="VB&lt; Crypt" id="c56b-3bc7-4218-0c6d" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">It is not the most comfortable place to sleep, but it is full of supplies. Spellcasters receive a +2 bonus on all Raise Zombie spells.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">It is not the most comfortable place to sleep, but it is full of supplies. Spellcasters receive a +3 bonus on all Raise Zombie and Animate Skull spells, regardless of whether it is cast in or out of game.</characteristic>
       </characteristics>
     </profile>
     <profile name="VB&lt; Inn" id="30f7-6355-e872-3bc1" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">This old inn has plenty of room to house soldiers and their gear. The maximum warband size, including the wizard, is increased to 11.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">This old inn has plenty of room to house soldiers and their gear. The wizard may keep an extra soldier in their warband. This soldier an be a specialist. However, this extra soldier cannot be used in a game and must remain in the base. Even with an inn, a wizard is still limited to eight soldiers in a game, with a maximum of four specialists. The wizard may change which soldier is left in the inn each game, which is useful if a soldier must miss a game due to an injury.</characteristic>
       </characteristics>
     </profile>
     <profile name="VB&lt; Laboratory" id="31df-e3a0-fae6-28a9" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">A mostly still-standing residence of a wizard from long ago. It is still filled with his notes and experiments. A wizard gains 20 experience points after each game from what he learns in the house.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">A mostly still-standing residence of a wizard from long ago. It is still filled with his notes and experiments. A wizard gains 20 experience points after each game from what he learns in the house. This does not count against the 300 experience point maximum for each game.</characteristic>
       </characteristics>
     </profile>
     <profile name="VB&lt; Library" id="6b0e-005f-f55c-2032" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">One of the many libraries scattered throughout the city. The volumes contained within this one have fallen to the ravages of weather and time. A few valuable texts have survived, however. After each game the warband may roll one die. On a 17–19, they find a random scroll. On a 20 they discover a random grimoire.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">One of the many libraries scattered throughout the city. The volumes contained within this one have fallen to the ravages of weather and time. A few valuable texts have survived, however. After each game the warband may roll one die. On a 15–18, they find a random scroll. On a 19–20 they discover a random grimoire.</characteristic>
       </characteristics>
     </profile>
     <profile name="VB&lt; Temple" id="7430-9a61-304b-fa66" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">The ruins of this once-holy building still project an aura of calm. Spellcasters receive a +1 bonus to any castings of Miraculous Cure or Restore Life spells.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">The ruins of this once-holy building still project an aura of calm. Spellcasters receive a +3 bonus to any castings of Miraculous Cure. Furthermore, roll a die after each game: on a 16+ they gain a free Potion of Healing.</characteristic>
       </characteristics>
     </profile>
     <profile name="VB&lt; Tower" id="7e5f-cdda-41ee-1f56" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">This half-ruined spire allows the wizard to get closer to the heavens and to clear his mind. The tower grants a +2 bonus to Reveal Secret spells.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">This half-ruined spire allows the wizard to get closer to the heavens and to clear his mind. The tower grants a +2 bonus to Reveal Secret and Awareness spells.</characteristic>
       </characteristics>
     </profile>
     <profile name="VB&lt; Treasury" id="9d0c-0d87-e0f4-f62b" hidden="false" typeId="6a27-ebed-78c2-c392" typeName="Base">
       <characteristics>
-        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">This treasury has remained relatively untouched and many of its vaults are still sealed. After each game, the warband may attempt to open a vault. Roll one die. If the result is 2–18 add that many gc to the warband’s treasury. If a 19 is rolled, add 100gc. If a 20 is rolled, the warband finds a treasure – determine what it is exactly as for a treasure token captured during a game. If a 1 is rolled, the warband has set off a magic trap – a warband member of the player’s choice is injured and must miss the next game while he recovers.</characteristic>
+        <characteristic name="Effects" typeId="05f5-a00f-5539-460e">This treasury has remained relatively untouched and many of its vaults are still sealed. After each game, the warband may attempt to open a vault. Roll one die. If the result is 2–16 add that many gc to the warband’s treasury. If a 17–18 is rolled, add 100gc. If a 19–20 is rolled, the warband finds a treasure – determine what it is exactly as for a treasure token captured during a game. If a 1 is rolled, the warband has set off a magic trap – a warband member of the player’s choice is injured and must miss the next game while he recovers.</characteristic>
       </characteristics>
     </profile>
     <profile name="VR&lt; Arcane Candle" id="70c0-6cdc-9df1-f18c" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
       <characteristics>
-        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Confers a +1 on Bind Demon spells.</characteristic>
+        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Confers a +1 on Bind Demon spells cast Out of Game</characteristic>
       </characteristics>
     </profile>
     <profile name="VR&lt; Carrier Pigeons" id="c48f-5ea4-9cc0-b212" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
       <characteristics>
-        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Carrier pigeons allow a wizard to more easily get messages to his agents outside Frostgrave. Soldiers hired by the wizard cost 1gc less. IMPORTANT: If selected amend the cost for current members in the warband in there entry form.</characteristic>
+        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Carrier pigeons allow a wizard to more easily get messages to his agents outside Frostgrave. Soldiers hired by the wizard cost 10gc less.</characteristic>
       </characteristics>
     </profile>
     <profile name="VR&lt; Celestial Telescope" id="8e03-d8ae-145a-da84" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
       <characteristics>
-        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Aids the wizard in divining the future. Once per game, he may add +2 to an initiative roll.</characteristic>
+        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Aids the wizard in divining the future. Once per game, he may add +5 to an initiative roll. Must be chosen before dice are rolled.</characteristic>
       </characteristics>
     </profile>
     <profile name="VR&lt; Crow Roost" id="5313-fd5e-2d4a-f1ca" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
@@ -12455,7 +12456,7 @@ example, if they have no open item slot).</description>
     </profile>
     <profile name="VR&lt; Kennel" id="6fe2-1527-fa43-8f31" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
       <characteristics>
-        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Allows a wizard to keep one war hound in his warband above his normal warband limit.</characteristic>
+        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Allows a wizard to keep one war hound or wolf animal in his warband above his normal warband limit.</characteristic>
       </characteristics>
     </profile>
     <profile name="VR&lt; Sarcophagus of Healing" id="55ba-460a-c9e1-1f91" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
@@ -12465,7 +12466,7 @@ example, if they have no open item slot).</description>
     </profile>
     <profile name="VR&lt; Scriptorium" id="3903-935e-773f-d55e" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
       <characteristics>
-        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Confers a +1 to all Write Scroll and Create Grimoire spells.</characteristic>
+        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Confers a +1 to all Write Scroll.</characteristic>
       </characteristics>
     </profile>
     <profile name="VR&lt; Summoning Circle" id="c8bd-5f2c-7d18-8a4b" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
@@ -12510,6 +12511,11 @@ example, if they have no open item slot).</description>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">6</characteristic>
         <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Undead</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="VR&lt; Summoning Candle" id="f4fc-cc0a-3a90-c388" hidden="false" typeId="55d8-93c4-c893-4721" typeName="Resources">
+      <characteristics>
+        <characteristic name="Effects" typeId="d16a-97b5-407f-dcc5">Confers a +1 to Casting Rolls for Summon Demon spells cast Out of Game.</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>
@@ -20208,7 +20214,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-5"/>
+        <cost name="pts" typeId="points" value="-50"/>
       </costs>
       <infoLinks>
         <infoLink name="VR&lt; Carrier Pigeons" id="7fb7-3c2d-f08b-5031" hidden="false" targetId="c48f-5ea4-9cc0-b212" type="profile"/>
@@ -21936,7 +21942,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-250"/>
+        <cost name="pts" typeId="points" value="-400"/>
       </costs>
       <infoLinks>
         <infoLink name="VR&lt; Kennel" id="92f1-77fa-7673-e4d1" hidden="false" targetId="6fe2-1527-fa43-8f31" type="profile"/>
@@ -28741,7 +28747,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-300"/>
       </costs>
       <infoLinks>
         <infoLink name="VR&lt; Sarcophagus of Healing" id="3134-4018-1f70-769f" hidden="false" targetId="55ba-460a-c9e1-1f91" type="profile"/>
@@ -28775,7 +28781,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-200"/>
       </costs>
       <infoLinks>
         <infoLink name="VR&lt; Scriptorium" id="868a-8a45-9e60-d598" hidden="false" targetId="3903-935e-773f-d55e" type="profile"/>
@@ -38664,6 +38670,18 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
           </repeats>
         </modifier>
       </modifiers>
+    </selectionEntry>
+    <selectionEntry name="Summoning Candle" id="8eb8-1323-a5fb-73d0" collective="false" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="1a2c-b761-e1ba-376f" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
+        <constraint id="bf47-5dd6-b5f3-e5ea" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="-100"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="VR&lt; Summoning Candle" id="8062-bf66-d30a-85a2" hidden="false" targetId="f4fc-cc0a-3a90-c388" type="profile"/>
+      </infoLinks>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedSelectionEntryGroups>
