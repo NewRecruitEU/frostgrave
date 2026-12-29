@@ -18018,7 +18018,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-500"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Elixir of Speed" id="5a1a-e9af-e34a-71de" collective="false" hidden="false" import="true" type="upgrade">
@@ -18034,7 +18034,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Fate Stone" id="126f-4512-9fdc-2bfb" collective="false" hidden="false" import="true" type="upgrade">
@@ -18042,7 +18042,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Gloves of Casting" id="5bb5-2ae1-051e-2d36" collective="false" hidden="false" import="true" type="upgrade">
@@ -18050,7 +18050,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Gloves of Strength" id="b43d-21ca-59f2-3dbd" collective="false" hidden="false" import="true" type="upgrade">
@@ -18109,12 +18109,12 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="-400"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Buy Orb of Power (8)" id="3644-63fc-4e09-4431" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Buy Orb of Power (6)" id="3644-63fc-4e09-4431" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-350"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Potion of Healing" id="8505-7bd2-2475-327b" collective="false" hidden="false" import="true" type="upgrade">
@@ -18122,7 +18122,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-75"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Potion of Invisibility" id="0894-d1b4-8643-786c" collective="false" hidden="false" import="true" type="upgrade">
@@ -18138,7 +18138,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-100"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Potion of Strength" id="4214-93c2-ddfb-dd37" collective="false" hidden="false" import="true" type="upgrade">
@@ -18146,7 +18146,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Potion of Teleportation" id="f4f3-e864-2662-74f2" collective="false" hidden="false" import="true" type="upgrade">
@@ -18154,7 +18154,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-100"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Potion of Toughness" id="6719-5cab-5281-2831" collective="false" hidden="false" import="true" type="upgrade">
@@ -18194,7 +18194,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-300"/>
+        <cost name="pts" typeId="points" value="-400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Ring of Will" id="a1e3-2ad4-bd11-c9f9" collective="false" hidden="false" import="true" type="upgrade">
@@ -18242,7 +18242,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-600"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Staff of Power (1)" id="49db-f2ed-450b-272f" collective="false" hidden="false" import="true" type="upgrade">
@@ -18250,7 +18250,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Staff of Power (2)" id="88c8-aceb-9641-65df" collective="false" hidden="false" import="true" type="upgrade">
@@ -18258,7 +18258,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-350"/>
+        <cost name="pts" typeId="points" value="-400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Staff of Power (3)" id="3a01-4ef5-6f6e-218f" collective="false" hidden="false" import="true" type="upgrade">
@@ -18266,7 +18266,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-500"/>
+        <cost name="pts" typeId="points" value="-1200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Buy Two-Hand Weapon DM+1" id="c866-16f5-2d11-9079" collective="false" hidden="false" import="true" type="upgrade">
@@ -18623,7 +18623,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Lost Orb of Power (8)" id="0593-e523-edb2-d25f" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Lost Orb of Power (6)" id="0593-e523-edb2-d25f" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -19020,7 +19020,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Obtained Orb of Power (8)" id="c550-45df-eeaf-9485" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Obtained Orb of Power (6)" id="c550-45df-eeaf-9485" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
@@ -19206,7 +19206,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Banner of Courage" id="c7a2-9f0e-1b66-3782" collective="false" hidden="false" import="true" type="upgrade">
@@ -19230,7 +19230,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Bow DM+2" id="1fa0-4052-5bb6-8528" collective="false" hidden="false" import="true" type="upgrade">
@@ -19310,7 +19310,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Drinking Horn of Healing" id="37c1-6752-116f-05c4" collective="false" hidden="false" import="true" type="upgrade">
@@ -19326,7 +19326,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="250"/>
+        <cost name="pts" typeId="points" value="1000"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Elixir of Speed" id="4d24-716f-6778-55e7" collective="false" hidden="false" import="true" type="upgrade">
@@ -19334,7 +19334,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Explosive Cocktail" id="8d54-c821-dfdc-f31c" collective="false" hidden="false" import="true" type="upgrade">
@@ -19342,7 +19342,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Fate Stone" id="7e41-f80b-e573-54d2" collective="false" hidden="false" import="true" type="upgrade">
@@ -19350,7 +19350,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Gloves of Casting" id="5efc-f9e3-2c54-af65" collective="false" hidden="false" import="true" type="upgrade">
@@ -19358,7 +19358,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Gloves of Strength" id="6b35-fb14-1b28-6510" collective="false" hidden="false" import="true" type="upgrade">
@@ -19398,7 +19398,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Leather Armour A+1" id="a6aa-2572-1794-21fb" collective="false" hidden="false" import="true" type="upgrade">
@@ -19417,17 +19417,17 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="&gt; Sell Orb of Power (8)" id="08a0-1a13-b8e3-e590" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="&gt; Sell Orb of Power (6)" id="08a0-1a13-b8e3-e590" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="175"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Potion of Healing" id="1d3d-2a1c-3d53-fcec" collective="false" hidden="false" import="true" type="upgrade">
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="50"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Potion of Invisibility" id="2e00-77fa-f087-ef7a" collective="false" hidden="false" import="true" type="upgrade">
@@ -19443,7 +19443,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="50"/>
+        <cost name="pts" typeId="points" value="400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Potion of Strength" id="93d3-218c-94d5-d006" collective="false" hidden="false" import="true" type="upgrade">
@@ -19451,7 +19451,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="40"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Potion of Teleportation" id="4528-06ec-cf7d-5269" collective="false" hidden="false" import="true" type="upgrade">
@@ -19459,7 +19459,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="50"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Potion of Toughness" id="6170-e4fc-ec59-1868" collective="false" hidden="false" import="true" type="upgrade">
@@ -19467,7 +19467,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Ring of Power (1)" id="92f4-a84f-dcc7-c84f" collective="false" hidden="false" import="true" type="upgrade">
@@ -19547,7 +19547,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="300"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Staff of Power (1)" id="daa4-3694-6c10-a887" collective="false" hidden="false" import="true" type="upgrade">
@@ -19555,7 +19555,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="150"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Staff of Power (2)" id="2c6f-ae4d-7269-dc7d" collective="false" hidden="false" import="true" type="upgrade">
@@ -19563,7 +19563,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="175"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Staff of Power (3)" id="d723-2ee5-b32b-4751" collective="false" hidden="false" import="true" type="upgrade">
@@ -19571,7 +19571,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="250"/>
+        <cost name="pts" typeId="points" value="300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Sell Two-Hand Weapon DM+1" id="e41f-a3dc-68bc-f2e8" collective="false" hidden="false" import="true" type="upgrade">
@@ -19611,7 +19611,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="3000"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Elixir of Speed" id="a827-b288-2631-990e" collective="false" hidden="false" import="true" type="upgrade">
@@ -19648,7 +19648,7 @@ example, if they have no open item slot).</description>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="2000"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Potion of Strength" id="1da9-a3e0-7536-b9f0" collective="false" hidden="false" import="true" type="upgrade">
@@ -22231,7 +22231,7 @@ example, if they have no open item slot).</description>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
-    <selectionEntry name="Orb of Power (8)" id="742c-290e-ea51-4bcf" collective="false" hidden="true" import="true" type="upgrade">
+    <selectionEntry name="Orb of Power (6)" id="742c-290e-ea51-4bcf" collective="false" hidden="true" import="true" type="upgrade">
       <constraints>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
         <constraint id="maxInRoster" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="0"/>
@@ -22252,7 +22252,7 @@ example, if they have no open item slot).</description>
         </modifier>
       </modifiers>
       <rules>
-        <rule name="Orb of Power (8)" id="60aa-cb49-a90b-5ff1" hidden="false">
+        <rule name="Orb of Power (6)" id="60aa-cb49-a90b-5ff1" hidden="false">
           <description>Items of power provide a spellcaster with an additional pool from which he can draw to empower a spell or augment a Will roll in the same way as he can using his own Health. The number in brackets is the amount of power that can be drawn from an item before the pool runs dry. So a Staff of Power (3) can be used to increase a single casting roll by +3, three casting rolls by +1 each, or one by +2 and one by +1. This power can be used in conjunction with the spellcaster’s Health to empower a spell. So a wizard needing to increase his casting roll by 5 could use 3 from a Staff of Power and 2 from his own Health.
 Staffs and Rings of Power recharge between games, but Orbs of Power do not regenerate – once it has been tapped for 8 points of additional power it is empty and can’t even be sold. A Staff of Power counts as a regular staff for combat purposes.</description>
         </rule>
@@ -24025,7 +24025,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry name="QTY Orb of Power (8)" id="8a6b-1e9a-2a03-8e5e" collective="false" hidden="false" import="true" type="upgrade">
+    <selectionEntry name="QTY Orb of Power (6)" id="8a6b-1e9a-2a03-8e5e" collective="false" hidden="false" import="true" type="upgrade">
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="0"/>
@@ -35857,7 +35857,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="cc22-04da-8231-1ce4" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-1500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Bottle of Darkness" id="b79c-f8b8-1875-86b7" collective="false" hidden="false" import="true" type="upgrade">
@@ -35881,7 +35881,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="bfef-9813-8718-12c5" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Bottle of Darkness" id="c73b-bde5-ab5b-da90" collective="false" hidden="false" import="true" type="upgrade">
@@ -35889,7 +35889,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="dbc6-6956-f8e4-5c02" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="600"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Bottle of Darkness" id="71c3-6830-192b-cb06" collective="false" hidden="false" import="true" type="upgrade">
@@ -36004,7 +36004,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="947f-a81f-36e4-df8d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Bottle of Null" id="0371-3322-4886-606c" collective="false" hidden="false" import="true" type="upgrade">
@@ -36028,7 +36028,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="abf6-e997-99d4-9b52" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Bottle of Null" id="42b5-d701-e2f2-9545" collective="false" hidden="false" import="true" type="upgrade">
@@ -36036,7 +36036,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="0d0e-1bd5-cba8-d1b2" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="1000"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Bottle of Null" id="f508-d7f3-e905-eb21" collective="false" hidden="false" import="true" type="upgrade">
@@ -36095,7 +36095,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="b34a-1581-2b51-ec57" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Construct Oil" id="bf92-0a02-040e-43d8" collective="false" hidden="false" import="true" type="upgrade">
@@ -36119,7 +36119,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="3411-f63b-77c5-e42c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="50"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Construct Oil" id="e6f8-57a6-19ab-cfc8" collective="false" hidden="false" import="true" type="upgrade">
@@ -36238,7 +36238,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="278e-b5b3-6dff-56d1" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Cordial of Clearsight" id="064c-c06f-d233-46d0" collective="false" hidden="false" import="true" type="upgrade">
@@ -36333,7 +36333,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="a0bc-5827-7880-237b" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Cordial of Empowerment" id="3171-e822-044a-dddd" collective="false" hidden="false" import="true" type="upgrade">
@@ -36357,7 +36357,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="a992-a910-8b81-a4c6" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-200"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Cordial of Empowerment" id="64d3-f803-43ef-66cc" collective="false" hidden="false" import="true" type="upgrade">
@@ -36365,7 +36365,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="da6a-dad1-7779-0389" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Cordial of Empowerment" id="6c21-94a6-6f84-7dcf" collective="false" hidden="false" import="true" type="upgrade">
@@ -36452,7 +36452,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="ebd8-6294-4edf-5499" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Elixir of the Chameleon" id="8296-f315-c0c5-9e6d" collective="false" hidden="false" import="true" type="upgrade">
@@ -36476,7 +36476,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="88a3-9e5b-e29e-1df1" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="140"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Elixir of the Chameleon" id="e4f0-1e51-a566-2211" collective="false" hidden="false" import="true" type="upgrade">
@@ -36605,7 +36605,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="a665-3bf6-4c92-e37c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Ethereal Vacuum" id="9b41-1748-bb31-c29f" collective="false" hidden="false" import="true" type="upgrade">
@@ -36613,7 +36613,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="c741-4c2a-654f-51f6" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="800"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Ethereal Vacuum" id="2525-0f07-f299-45f4" collective="false" hidden="false" import="true" type="upgrade">
@@ -36734,7 +36734,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="b879-09d5-1776-450d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Philtre of Fairy Dust" id="771f-dc62-ff23-1b51" collective="false" hidden="false" import="true" type="upgrade">
@@ -36839,7 +36839,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="23c6-e871-f4be-1672" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Philtre of Fury" id="d552-3e45-b0d6-d0b3" collective="false" hidden="false" import="true" type="upgrade">
@@ -36863,7 +36863,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="fe75-1c16-7bf4-03a3" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Philtre of Fury" id="17ae-7664-1289-7db4" collective="false" hidden="false" import="true" type="upgrade">
@@ -36968,7 +36968,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="dad2-a122-e3e3-cd1d" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Poison" id="bec8-ba44-5328-41d0" collective="false" hidden="false" import="true" type="upgrade">
@@ -36992,7 +36992,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="169c-c635-eaf2-1f09" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Poison" id="0ceb-9553-5a58-5cb9" collective="false" hidden="false" import="true" type="upgrade">
@@ -37097,7 +37097,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="4f5d-7fa8-22e1-faad" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Potion of Elemental Absorption" id="8511-a5c8-6b00-d194" collective="false" hidden="false" import="true" type="upgrade">
@@ -37121,7 +37121,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="fe4d-c15b-2705-8113" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Potion of Elemental Absorption" id="f766-2d0c-42d5-3398" collective="false" hidden="false" import="true" type="upgrade">
@@ -37226,7 +37226,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="24ea-7458-6430-f429" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Potion of Fire Breath" id="36e1-aaaf-6edf-a136" collective="false" hidden="false" import="true" type="upgrade">
@@ -37250,7 +37250,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="51a7-5cc6-72ac-18fd" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Potion of Fire Breath" id="7fc2-1abe-8094-d526" collective="false" hidden="false" import="true" type="upgrade">
@@ -37355,7 +37355,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="b818-6d38-23fb-3122" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-100"/>
+        <cost name="pts" typeId="points" value="-50"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Potion of Iron Mind" id="955d-d57f-84d0-e6d0" collective="false" hidden="false" import="true" type="upgrade">
@@ -37379,7 +37379,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="d780-d4a6-5f96-2ac6" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="50"/>
+        <cost name="pts" typeId="points" value="30"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Potion of Iron Mind" id="6493-c6ff-2148-34b0" collective="false" hidden="false" import="true" type="upgrade">
@@ -37484,7 +37484,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="ef66-4564-319d-e463" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-100"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Potion of Preservation" id="bfde-271a-bed9-26f6" collective="false" hidden="false" import="true" type="upgrade">
@@ -37508,7 +37508,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="037e-6fb4-9c33-49ab" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="50"/>
+        <cost name="pts" typeId="points" value="300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Potion of Preservation" id="f7f2-81e0-3886-9ce6" collective="false" hidden="false" import="true" type="upgrade">
@@ -37613,7 +37613,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="17b0-0b39-2462-5415" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-100"/>
+        <cost name="pts" typeId="points" value="-2000"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Potion of Restoration" id="f423-b44f-1c77-9476" collective="false" hidden="false" import="true" type="upgrade">
@@ -37637,7 +37637,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="fad9-0b84-4927-b534" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="50"/>
+        <cost name="pts" typeId="points" value="300"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Potion of Restoration" id="f369-0815-c0f6-1767" collective="false" hidden="false" import="true" type="upgrade">
@@ -37645,7 +37645,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="801f-4bc8-b7df-2ec2" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="750"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Potion of Restoration" id="17af-62d6-c5d7-a0ff" collective="false" hidden="false" import="true" type="upgrade">
@@ -37742,7 +37742,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="d714-41bd-63dd-9bdf" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-1500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Shatterstar Draught" id="862a-7c45-7b49-b552" collective="false" hidden="false" import="true" type="upgrade">
@@ -37766,7 +37766,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="94fc-1e26-9deb-d77a" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Shatterstar Draught" id="b975-6ab2-9b45-401c" collective="false" hidden="false" import="true" type="upgrade">
@@ -37774,7 +37774,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="4479-4682-3320-a976" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="600"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Shatterstar Draught" id="51f5-662a-8d07-0d53" collective="false" hidden="false" import="true" type="upgrade">
@@ -37871,7 +37871,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="0754-5d97-aaee-63d7" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-50"/>
+        <cost name="pts" typeId="points" value="-500"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Shrinking Potion" id="51ea-5f44-b64b-71c1" collective="false" hidden="false" import="true" type="upgrade">
@@ -37895,7 +37895,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="602a-3398-8be5-2677" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="25"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Used Shrinking Potion" id="e488-c2c1-9287-2d8d" collective="false" hidden="false" import="true" type="upgrade">
@@ -37903,7 +37903,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="9087-f5da-8c7f-e71c" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="0"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Shrinking Potion" id="8834-9f36-dc1a-3190" collective="false" hidden="false" import="true" type="upgrade">
@@ -38024,7 +38024,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="ea99-e0ba-6382-2dee" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="100"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Construct Hammer" id="0872-aa40-c6a8-b094" collective="false" hidden="false" import="true" type="upgrade">
@@ -38109,7 +38109,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="56ae-2ddd-6e65-1ffd" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="-600"/>
+        <cost name="pts" typeId="points" value="-400"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="&gt; Lost Wand of Light" id="1250-9e74-5efd-6658" collective="false" hidden="false" import="true" type="upgrade">
@@ -38133,7 +38133,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
         <constraint id="5a7a-c2c5-1974-b117" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="300"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
     </selectionEntry>
     <selectionEntry name="QTY Wand of Light" id="dcaa-5114-555a-0418" collective="false" hidden="false" import="true" type="upgrade">
@@ -51484,7 +51484,7 @@ Staffs and Rings of Power recharge between games, but Orbs of Power do not regen
             <entryLink name="QTY Ring of Power (1)" id="b46b-70ca-6b6c-0772" collective="false" hidden="false" import="true" targetId="3547-ab82-eeac-7fb4" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
-        <selectionEntryGroup name="&lt; Orb of Power (8) &gt;" id="70e1-f19b-7980-4edb" collective="false" hidden="false" import="true">
+        <selectionEntryGroup name="&lt; Orb of Power (6) &gt;" id="70e1-f19b-7980-4edb" collective="false" hidden="false" import="true">
           <constraints>
             <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
           </constraints>
