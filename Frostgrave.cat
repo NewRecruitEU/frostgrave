@@ -6340,6 +6340,25 @@ example, if they have no open item slot).</description>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
+    <selectionEntry name="Bear" id="3569-1ee5-8702-4706" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="e92c-bd28-5fcc-35c1" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="-20"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="3e2e-0862-bc24-413f" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Bear" id="fca1-975e-16cc-bcd0" hidden="false" targetId="65d4-6114-9a18-c285" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Bear" id="fb50-27db-90a7-d131" hidden="false">
+          <description>Animal, Large, Strong</description>
+        </rule>
+      </rules>
+    </selectionEntry>
   </selectionEntries>
   <sharedProfiles>
     <profile name="0&lt; Crumble" id="7445-d3f6-7043-313d" hidden="false" typeId="d453-c7b2-715a-3ea9" typeName="5&lt; Spells">
@@ -11110,7 +11129,7 @@ example, if they have no open item slot).</description>
         <characteristic name="M" typeId="b0a8-17cb-2468-7859">6</characteristic>
         <characteristic name="F" typeId="d5cb-941f-2259-93dc">+4</characteristic>
         <characteristic name="S" typeId="204b-12be-0854-273c">+0</characteristic>
-        <characteristic name="A" typeId="45c3-f08e-cb48-48ce">10</characteristic>
+        <characteristic name="A" typeId="45c3-f08e-cb48-48ce">12</characteristic>
         <characteristic name="W" typeId="777f-d9f6-bd2b-1c89">+0</characteristic>
         <characteristic name="H" typeId="fd61-35d6-df3c-8b96">14</characteristic>
         <characteristic name="Notes" typeId="315c-e115-52f8-d14c">Animal, Large</characteristic>
@@ -11617,11 +11636,11 @@ example, if they have no open item slot).</description>
     <profile name="Pack Mule" id="7caa-2b9a-3b38-f67e" hidden="false" typeId="1387-ea5a-ab97-4b97" typeName="1&lt; Soldier">
       <characteristics>
         <characteristic name="M" typeId="a22a-59bf-0218-49e5">6</characteristic>
-        <characteristic name="F" typeId="ef87-22c3-aa6a-d30b">+0</characteristic>
+        <characteristic name="F" typeId="ef87-22c3-aa6a-d30b">+4</characteristic>
         <characteristic name="S" typeId="730b-9ead-9479-ff5f">+0</characteristic>
-        <characteristic name="A" typeId="fc68-ba54-941f-8531">10</characteristic>
+        <characteristic name="A" typeId="fc68-ba54-941f-8531">12</characteristic>
         <characteristic name="W" typeId="6647-05d8-6ce6-0d83">+0</characteristic>
-        <characteristic name="H" typeId="eb16-fb65-7a7f-ba1f">10</characteristic>
+        <characteristic name="H" typeId="eb16-fb65-7a7f-ba1f">14</characteristic>
       </characteristics>
       <modifiers>
         <modifier field="ef87-22c3-aa6a-d30b" type="append" value="(+1)">
