@@ -2288,6 +2288,9 @@
           </constraints>
           <selectionEntries>
             <selectionEntry name="Bear" id="96c7-ad5d-54bf-3d4c" collective="false" hidden="false" import="true" type="model">
+              <categoryLinks>
+                <categoryLink name="Soldier/ Creatures" id="3ca4-5021-de2e-1efd" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+              </categoryLinks>
               <constraints>
                 <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
               </constraints>
@@ -2299,6 +2302,9 @@
               </infoLinks>
             </selectionEntry>
             <selectionEntry name="Wolf" id="78b3-e5a8-9433-bd94" collective="false" hidden="false" import="true" type="model">
+              <categoryLinks>
+                <categoryLink name="Soldier/ Creatures" id="add9-b7ea-296d-9a32" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+              </categoryLinks>
               <constraints>
                 <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
               </constraints>
@@ -2310,6 +2316,9 @@
               </infoLinks>
             </selectionEntry>
             <selectionEntry name="Ice Toad" id="0887-d9f7-8fa0-aac9" collective="false" hidden="false" import="true" type="model">
+              <categoryLinks>
+                <categoryLink name="Soldier/ Creatures" id="37db-4ace-2711-c75c" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+              </categoryLinks>
               <constraints>
                 <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
               </constraints>
@@ -2321,6 +2330,9 @@
               </infoLinks>
             </selectionEntry>
             <selectionEntry name="Snow Leopard" id="285a-7f01-e14b-1b30" collective="false" hidden="false" import="true" type="model">
+              <categoryLinks>
+                <categoryLink name="Soldier/ Creatures" id="9bc0-5273-c9f7-4bf5" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+              </categoryLinks>
               <constraints>
                 <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
               </constraints>
@@ -2359,9 +2371,21 @@
             <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Small Construct" id="2b4d-b088-7507-fac2" collective="false" hidden="false" import="true" targetId="3ead-9993-4478-a7ea" type="selectionEntry"/>
-            <entryLink name="Medium Construct" id="9639-eb67-14d7-7d20" collective="false" hidden="false" import="true" targetId="da40-3c08-6fa2-36f7" type="selectionEntry"/>
-            <entryLink name="Large Construct" id="544b-b2a0-08ad-61bc" collective="false" hidden="false" import="true" targetId="ee4a-151b-4bf5-272d" type="selectionEntry"/>
+            <entryLink name="Small Construct" id="2b4d-b088-7507-fac2" collective="false" hidden="false" import="true" targetId="3ead-9993-4478-a7ea" type="selectionEntry">
+              <categoryLinks>
+                <categoryLink name="Soldier/ Creatures" id="42ae-312e-74ea-4479" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+              </categoryLinks>
+            </entryLink>
+            <entryLink name="Medium Construct" id="9639-eb67-14d7-7d20" collective="false" hidden="false" import="true" targetId="da40-3c08-6fa2-36f7" type="selectionEntry">
+              <categoryLinks>
+                <categoryLink name="Soldier/ Creatures" id="41a6-046a-7339-4840" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+              </categoryLinks>
+            </entryLink>
+            <entryLink name="Large Construct" id="544b-b2a0-08ad-61bc" collective="false" hidden="false" import="true" targetId="ee4a-151b-4bf5-272d" type="selectionEntry">
+              <categoryLinks>
+                <categoryLink name="Soldier/ Creatures" id="64af-bf5e-057d-c752" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+              </categoryLinks>
+            </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -4608,6 +4632,7 @@ example, if they have no open item slot).</description>
     <selectionEntry name="Raise Zombie" id="8ddf-6cbb-d3a3-c98a" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="&gt; Additional Soldiers" id="8ddf-6cbb-d3a3-c98a-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
+        <categoryLink name="Soldier/ Creatures" id="4975-5e7f-6bda-77b6" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -21820,6 +21845,9 @@ example, if they have no open item slot).</description>
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Imp" id="2ec5-d604-15b1-6d8b" collective="false" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="62bc-6c24-06af-5f90" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
         <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
@@ -22112,6 +22140,9 @@ example, if they have no open item slot).</description>
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Major Demon" id="b49b-3b19-a962-d7b2" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="7e23-4663-8dd7-fa17" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>
@@ -22150,6 +22181,9 @@ example, if they have no open item slot).</description>
       </modifiers>
     </selectionEntry>
     <selectionEntry name="Minor Demon" id="3805-b5d2-8149-c97d" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="491f-05c2-252a-4825" hidden="false" primary="false" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
       <costs>
         <cost name="pts" typeId="points" value="0"/>
       </costs>

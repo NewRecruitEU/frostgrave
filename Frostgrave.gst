@@ -18,6 +18,7 @@
     <categoryEntry name="&gt; Dead or Dismissed" id="dd89-c6da-59f8-0fa7" hidden="false"/>
     <categoryEntry name="&gt; Brewery" id="7dbe-815f-bb5b-390a" hidden="false"/>
     <categoryEntry name="&gt; Inn" id="7a12-9ec0-2b81-6143" hidden="false"/>
+    <categoryEntry name="Soldier/ Creatures" id="d946-55a6-981f-52ba" hidden="false"/>
   </categoryEntries>
   <costTypes>
     <costType name="pts" id="points" defaultCostLimit="0" hidden="false"/>
@@ -66,6 +67,11 @@
         </categoryLink>
         <categoryLink name="&gt; Brewery" id="f580-839a-93a0-d53d-7dbe-815f-bb5b-390a" hidden="false" primary="false" targetId="7dbe-815f-bb5b-390a"/>
         <categoryLink name="&gt; Inn" id="f580-839a-93a0-d53d-7a12-9ec0-2b81-6143" hidden="false" primary="false" targetId="7a12-9ec0-2b81-6143"/>
+        <categoryLink name="Soldier/ Creatures" id="7d19-a5b5-65ab-e3f9" hidden="false" targetId="d946-55a6-981f-52ba">
+          <constraints>
+            <constraint id="a5bf-25df-ab2f-4324" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-1000000"/>
+          </constraints>
+        </categoryLink>
       </categoryLinks>
       <constraints>
         <constraint id="minPoints" field="points" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="parent" shared="false" type="min" value="-10000"/>
