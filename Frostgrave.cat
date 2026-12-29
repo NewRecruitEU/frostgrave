@@ -15,7 +15,6 @@
         <selectionEntryGroup name="2 &lt; Gold &gt;" id="eb1f-6226-c5af-e1be" collective="false" hidden="false" import="true">
           <entryLinks>
             <entryLink name="Gc Total Gained" id="d65c-b357-a03b-63f9" collective="false" hidden="false" import="true" targetId="2761-d2af-6dee-2ab5" type="selectionEntry"/>
-            <entryLink name="Bounty - Werewolf Head" id="40fb-8e5d-c2a8-6ecb" collective="false" hidden="false" import="true" targetId="731b-93aa-1a26-1acb" type="selectionEntry"/>
           </entryLinks>
           <selectionEntries>
             <selectionEntry name="&lt; Warband Starting Fund" id="99c0-79f0-2a56-53e5" collective="false" hidden="false" import="true" type="upgrade">
@@ -103,6 +102,9 @@
           </selectionEntryGroups>
         </selectionEntryGroup>
         <selectionEntryGroup name="4 &lt; Game requirments &gt;" id="5cd8-377c-0544-b8d1" collective="false" hidden="false" import="true">
+          <entryLinks>
+            <entryLink name="Base and Base Resources" id="5edf-4205-0a69-f0a4" hidden="false" import="true" targetId="134d-3bb3-e331-289a" type="selectionEntry"/>
+          </entryLinks>
           <selectionEntryGroups>
             <selectionEntryGroup name="&lt; Pre-Game &gt;" id="8d64-f5be-abf6-65e0" collective="false" hidden="false" import="true">
               <entryLinks>
