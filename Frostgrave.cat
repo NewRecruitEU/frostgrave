@@ -2350,8 +2350,7 @@
     </selectionEntry>
     <selectionEntry name="Animate Construct" id="3642-7e3b-9892-d0aa" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="&gt; Additional Soldiers" id="3642-7e3b-9892-d0aa-fead-a942-31bd-08a3" hidden="false" primary="false" targetId="fead-a942-31bd-08a3"/>
-        <categoryLink name="Soldier/ Creatures" id="0dd3-63ed-296b-1323" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+        <categoryLink name="&gt; Additional Soldiers" id="3642-7e3b-9892-d0aa-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -5139,8 +5138,7 @@ example, if they have no open item slot).</description>
     </selectionEntry>
     <selectionEntry name="Summon Demon" id="0e05-3036-a5f6-849e" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
-        <categoryLink name="&gt; Additional Soldiers" id="0e05-3036-a5f6-849e-fead-a942-31bd-08a3" hidden="false" primary="false" targetId="fead-a942-31bd-08a3"/>
-        <categoryLink name="Soldier/ Creatures" id="1234-2d9b-b4e9-493a" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+        <categoryLink name="&gt; Additional Soldiers" id="0e05-3036-a5f6-849e-fead-a942-31bd-08a3" hidden="false" primary="true" targetId="fead-a942-31bd-08a3"/>
       </categoryLinks>
       <constraints>
         <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
@@ -5165,34 +5163,6 @@ example, if they have no open item slot).</description>
             <entryLink name="Major Demon" id="a50b-bc93-951f-a951" collective="false" hidden="false" import="true" targetId="b49b-3b19-a962-d7b2" type="selectionEntry"/>
             <entryLink name="Minor Demon" id="c7bd-c6c5-8290-65af" collective="false" hidden="false" import="true" targetId="3805-b5d2-8149-c97d" type="selectionEntry"/>
             <entryLink name="Imp" id="c5be-b6aa-faee-4fc7" collective="false" hidden="false" import="true" targetId="a3ac-44c0-c149-5511" type="selectionEntry"/>
-          </entryLinks>
-        </selectionEntryGroup>
-      </selectionEntryGroups>
-    </selectionEntry>
-    <selectionEntry name="Summon Demon" id="5958-7163-69a4-8aae" collective="false" hidden="true" import="true" type="model">
-      <constraints>
-        <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="0"/>
-      </constraints>
-      <costs>
-        <cost name="pts" typeId="points" value="0"/>
-      </costs>
-      <modifiers>
-        <modifier field="hidden" type="set" value="false">
-          <conditions>
-            <condition childId="e6bc-e52b-0461-f1f1" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="equalTo" value="1"/>
-          </conditions>
-        </modifier>
-      </modifiers>
-      <selectionEntryGroups>
-        <selectionEntryGroup name="Demon Summoned" id="f16b-dbb6-c705-40b1" collective="false" hidden="false" import="true">
-          <constraints>
-            <constraint id="minSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="min" value="1"/>
-            <constraint id="maxSelections" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="false" type="max" value="1"/>
-          </constraints>
-          <entryLinks>
-            <entryLink name="Major Demon" id="9646-8c36-f93f-720b" collective="false" hidden="false" import="true" targetId="b49b-3b19-a962-d7b2" type="selectionEntry"/>
-            <entryLink name="Minor Demon" id="8541-f559-e858-c6f3" collective="false" hidden="false" import="true" targetId="3805-b5d2-8149-c97d" type="selectionEntry"/>
-            <entryLink name="Imp" id="7e85-d0ea-d3e1-cb15" collective="false" hidden="false" import="true" targetId="a3ac-44c0-c149-5511" type="selectionEntry"/>
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -6346,7 +6316,7 @@ example, if they have no open item slot).</description>
         <categoryLink name="Soldier/ Creatures" id="e92c-bd28-5fcc-35c1" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="-20"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Set Current Health" id="3e2e-0862-bc24-413f" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
@@ -6365,7 +6335,7 @@ example, if they have no open item slot).</description>
         <categoryLink name="Soldier/ Creatures" id="cac2-e228-9b60-7adc" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="-20"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Set Current Health" id="ae88-7300-5a18-28df" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
@@ -6384,7 +6354,7 @@ example, if they have no open item slot).</description>
         <categoryLink name="Soldier/ Creatures" id="203f-398e-87e9-b87b" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="-20"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Set Current Health" id="0487-d613-580d-460a" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
@@ -6403,7 +6373,7 @@ example, if they have no open item slot).</description>
         <categoryLink name="Soldier/ Creatures" id="fc1d-dcab-e864-ee8e" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="-20"/>
+        <cost name="pts" typeId="points" value="0"/>
       </costs>
       <entryLinks>
         <entryLink name="Set Current Health" id="0f9a-0727-e96d-ed39" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
@@ -6414,6 +6384,139 @@ example, if they have no open item slot).</description>
       <rules>
         <rule name="Wolf" id="84c7-7527-d54a-d9e5" hidden="false">
           <description>Animal, Pack Hunter</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Zombie" id="939d-2b3e-4df4-81da" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="eb17-39be-628c-805a" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="5985-fa6b-1e10-9a54" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Zombie" id="c46a-b526-e255-50a5" hidden="false" targetId="c72a-426a-1d62-9c12" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Zombie" id="e766-4bc1-08d0-42dc" hidden="false">
+          <description>Undead</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Imp" id="da5b-1107-a0ec-8218" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="995c-f392-5b96-55c2" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="22f6-056a-e39d-36a4" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Imp" id="1e74-5900-008c-d5ae" hidden="false" targetId="c8f4-8e8a-e24b-5fe3" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Imp" id="a499-6061-5322-8b6f" hidden="false">
+          <description>Demon</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Minor Demon" id="e4c5-25d7-1985-0db3" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="322c-8eb4-d016-3e35" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="f7c2-b2f3-0aaf-a7b2" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Minor Demon" id="5514-91bb-d6c8-a128" hidden="false" targetId="4240-c110-777d-010d" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Minor Demon" id="ac8f-d39e-39c9-bf55" hidden="false">
+          <description>Demon</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Major Demon" id="2e0b-a1ce-7146-6598" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="e99c-477c-e4a7-e95f" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="6076-b9bc-d01a-471e" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Major Demon" id="a102-5f22-0a3e-b861" hidden="false" targetId="5f81-1178-8853-df25" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Major Demon" id="c77b-a07d-f225-d397" hidden="false">
+          <description>Demon, Large, Strong, True Sight</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Small Construct" id="e7bf-a18b-b87d-ac07" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="76ea-888e-439a-50ad" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="1e3f-3e4d-9da3-ff40" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Small Construct" id="58ac-569f-caed-79fd" hidden="false" targetId="81f8-7645-92c5-7c75" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Small Construct" id="9142-5a20-9ddf-d697" hidden="false">
+          <description>Construct</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Medium Construct" id="5f46-80b8-c794-5755" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="5a5d-0bdc-54e6-3b46" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="01d5-c376-609c-4fea" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Medium Construct" id="215d-6c28-41e3-a1c3" hidden="false" targetId="cf8c-28d7-bfd2-4b60" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Medium Construct" id="8654-b3d6-719a-0d4a" hidden="false">
+          <description>Construct</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Large Construct" id="d107-1d78-9803-06ae" collective="false" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Soldier/ Creatures" id="4c9a-6dd9-c8ec-c75a" hidden="false" primary="true" targetId="d946-55a6-981f-52ba"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="0"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Set Current Health" id="e481-20bf-ac0b-884a" collective="false" hidden="false" import="true" targetId="417c-3fbc-944d-5cba" type="selectionEntry"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Large Construct" id="39f1-f0a0-c2f9-b26c" hidden="false" targetId="e77d-f05f-79d6-e6ad" type="profile"/>
+      </infoLinks>
+      <rules>
+        <rule name="Large Construct" id="9fa0-e526-85ec-eedf" hidden="false">
+          <description>Construct, Large, Strong</description>
         </rule>
       </rules>
     </selectionEntry>
